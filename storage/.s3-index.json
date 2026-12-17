@@ -6,5 +6,17 @@
     "archives",
     "other"
   ],
-  "objects": {}
+  "objects": {
+    "images/1797486164531-7bf9f3c2-Screenshot_2026-12-15_151422.png": {
+      "key": "images/1797486164531-7bf9f3c2-Screenshot_2026-12-15_151422.png",
+      "filename": "1797486164531-7bf9f3c2-Screenshot_2026-12-15_151422.png",
+      "originalName": "Screenshot 2026-12-15 151422.png",
+      "size": 59621,
+      "contentType": "image/png",
+      "folder": "images",
+      "visibility": "public",
+      "uploadedAt": "2026-12-17T05:42:47.294Z",
+      "sha": "046a4f387e742c598ed24f1e7cf7ad19eb85b4c1"
+    }
+  }
 }
