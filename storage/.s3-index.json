@@ -28,17 +28,6 @@
       "visibility": "public",
       "uploadedAt": "2026-12-17T04:36:21.449Z",
       "sha": "046a4f387e742c598ed24f1e7cf7ad19eb85b4c1"
-    },
-    "images/1797482422856-d5115ab5-Core_Java_.pdf": {
-      "key": "images/1797482422856-d5115ab5-Core_Java_.pdf",
-      "filename": "1797482422856-d5115ab5-Core_Java_.pdf",
-      "originalName": "Core Java .pdf",
-      "size": 520529,
-      "contentType": "application/pdf",
-      "folder": "images",
-      "visibility": "private",
-      "uploadedAt": "2026-12-17T04:40:25.532Z",
-      "sha": "fdb7b0a0bbf1433a5d211ebc924bb5671e02c804"
     }
   }
 }
