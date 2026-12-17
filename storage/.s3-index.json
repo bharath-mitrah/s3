@@ -17,6 +17,17 @@
       "visibility": "public",
       "uploadedAt": "2026-12-17T05:42:47.294Z",
       "sha": "046a4f387e742c598ed24f1e7cf7ad19eb85b4c1"
+    },
+    "documents/1797487313839-c703164a-Bharath_Java_5_.pdf": {
+      "key": "documents/1797487313839-c703164a-Bharath_Java_5_.pdf",
+      "filename": "1797487313839-c703164a-Bharath_Java_5_.pdf",
+      "originalName": "Bharath_Java 5+.pdf",
+      "size": 199470,
+      "contentType": "application/pdf",
+      "folder": "documents",
+      "visibility": "public",
+      "uploadedAt": "2026-12-17T06:01:56.291Z",
+      "sha": "f9316d1e42c18c62b28b2e05fb354b572db82f7c"
     }
   }
 }
