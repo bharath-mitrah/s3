@@ -1,0 +1,3161 @@
+Status on 18-04-2025 :: Mitrahsoft
+- Attended the Java session.
+- Prepared for today's Java session topics and  practicing in IntelliJ.
+- Did the exercise from today's Java session in IntelliJ and Java Online Compiler.
+- Recalled the topics from the last Java session using the documentation and YouTube videos.
+
+
+Status on 19-04-2025 :: Mitrahsoft
+- participated in fresher event.
+
+
+Status on 21-04-2025 :: Mitrahsoft
+- Completed the String Task Rework.
+- Learn about, how to implement Regular Expression for Validation.
+- Solve one Leet code problem.
+- Learn about Java concepts in Youtube (Type conversion, Operators, Conditional Statements, Loops and OOPs).
+
+
+Status on 22-04-2025 :: Mitrahsoft
+- Learn about Array - Creating Array, Multi-Dimensional Array, Jagged Array, 3-Dimensional Array, Drawbacks of Array and Array of Objects.
+- Learn about String - Create a String, String Buffer and String Builder.
+- Learn about Static Keyword - Static Variable, Static Methods and Static Block.
+- Attended the Java session - Encapsulation and Abstraction.
+- learn about - Encapsulation, (Getters and Setters), (this and super) Keyword, Constructor and Naming Convention.
+
+
+Status on 23-04-2025 :: Mitrahsoft
+- Attended the Java session - Polymorphism and Inheritance.
+- Learned about Java OOPs concepts - Encapsulation, Abstraction, Polymorphism and Inheritance.
+- Prepared for Today Java session's Review - Encapsulation, Abstraction, Polymorphism and Inheritance.
+- Learned about remaining OOPs concepts - Association, Aggregation, Composition, Coupling and Cohesion
+
+
+Status on 24-04-2025 :: Mitrahsoft
+- Completed the Java OOPs Tasks.
+- Added validations for Java OOps Tasks 7 and 8.
+- Learn about Inheritance - Single Inheritance, Multi-Level Inheritance, Hierarchical Inheritance.
+- Recall the previous Java session's concepts.
+- Learn about Java remaining concepts - Packages and Access Modifier.
+- Practicing code in Java online compiler and InteliJ.
+
+
+Status on 25-04-2025 :: Mitrahsoft
+- Attended the Java session - Collection -> List, Stack.
+- Preparing for Today Java session's review and Practicing the code in Online Java compiler - List and Stack.
+- Working on Java OOPs Task reworks.
+- Recall previous Java concepts.
+
+
+Status on 28-04-2025 :: Mitrahsoft
+- completed Rework from Java String and OOPs Tasks.
+- completed the Array List - Task 1 and Task 2.
+- completed the Linked List - Task 1 and Task 2.
+- Now Learn about Java Previous Concepts.
+- Attended the Java Session - Hash Map, Set.
+
+
+Status on 29-04-2025 :: Mitrahsoft
+- Checks the list task and added some validations.
+- Recall the Java Collection - Array List and Linked List.
+- Learn about Java Collection framework Overview.
+- Java Collection - List, Set and Map.
+- Practicing Java collection Hashmap and Hash set.
+- Attended Java session - Hash table, Lembda, functional Interface and Method reference.
+
+
+Status on 30-04-2025 :: Mitrahsoft
+- To learn about Hash Table - How to works internally.
+- Completed the Java List Task's Rework.
+- Learned about Lambda expression and Functional Interface with simple example coding.
+- Learned about Java previous topic - Functional Interface types (Predicate, Function, Consumer, and Supplier) with simple example coding.
+- Learned about Method Reference - Reference to a static method, Reference to an instance method of a particular object, Reference to an instance method of an arbitrary object of a particular type and Reference to a constructor.
+
+
+Status on 02-05-2025 :: Mitrahsoft
+- Learned about Functional Interface types with example - Function, Predicate, BiFunction, BiPredicate, Consumer and Supplier.
+- Learning about Java Collection depth - List, Set, Queue Map, HashMap, TreeMap and LinkedHashMap.
+- Attened the Java class - Iterator, Stream, Collector and Optional class.
+- Wrote simple exercise from Stream API.
+
+
+Status on 03-05-2025 :: Mitrahsoft
+- Learn about Java collection and Completed the Java collection review.
+- Learn about Java Set and Map method.
+- Completed the Java Set and Map task.
+- Want to add validation from Java Set and Map tasks.
+
+
+Status on 05-05-2025 :: Mitrahsoft
+- Completed the Java Map Task 2.
+- Added the validation for Set and Map Task.
+- Attended the Java Class - Comparable, comparator, sealed class and record class.
+
+
+Status on 06-05-2025 :: Mitrahsoft
+- Learned about Java Version 17 concepts with simple example coding.
+- Completed the Java Map and Set Task.
+- To learn about how to without using built in methods and double looping.
+- Preparing for tomorrow Review from previous Topics - Lambda expression, Functional Interface, Method reference, Stream API, Optional Class, Collector Class, Sealed class, Record class, Comparable and Comparator.
+
+
+Status on 07-05-2025 :: Mitrahsoft
+- Attended the Java session - Exception Handling.
+- Learn about Today session concept - Exception Handling.
+- Completed the Java Stream first Task.
+- Learned about Java Previous concept - Lambda expression, Functional Interface, Comparable, comparator, Sealed class and Record class.
+
+
+Status on 12-05-2025 :: Mitrahsoft
+- Prepared for Java Monthly review.
+- Completed the Java Stream Task.
+- Attended the Spring Boot class.
+- Attended the Monthly review and Completed.
+- Create Spring Boot sample application.
+
+
+Status on 13-05-2025 :: Mitrahsoft
+- To learn about Previous Spring Boot session's topics.
+- To Write the OPPs concepts example code for monthly review.
+- Write the code for simple CRUD using list of Object in spring Boot.
+- Attended Spring Boot Session - CRUD Operation creation GET and POST request.
+- Attended the Exception Handling review.
+- To learn about PostgreSQL Query.
+
+
+Status on 14-05-2025 :: Mitrahsoft
+- Wrote the code for previous spring boot session topic example of creating GET and POST Request.
+- Completed the Exception Handling review.
+- Completed the GET, POST, PUT and DELETE endpoint for Employee Details Application.
+- Almost Completed the Query path to filter the data for Employee Details Task.
+
+
+Status on 15-05-2025 :: Mitrahsoft
+- Learned about Custom Query using Optional Parameter value.
+- Learned about GET, POST, PUT, PATCH and DELETE Request and How to implement in real time.
+- Reworking the Spring Boot Employee Management System Task - Senior's Requirement.
+- Completed Spring Boot Employee Management System Task and submitted it.
+
+
+Status on 16-05-2025 :: Mitrahsoft
+- Recall the Java concepts - Type Casting (Up Casting and Down Casting), Abstract class and Interface.
+- Learn about Relationship -  One to Many
+- Completed the Department and Employee all Endpoint and Get search path.
+- Completed updated Employee details Task - Building REST APIs, Performing CRUD operations, Using validation, entity relationships and Added DTO.
+
+
+Status on 17-05-2025 :: Mitrahsoft
+- completed the Updated Employee Management System Task and Submitted it.
+
+
+Status on 19-05-2025 :: Mitrahsoft
+- Created simple Spring Boot GET request and implemented swagger - Tested Swagger.
+- Learning about Spring Boot Annotations with simple example coding.
+- @CrossOrigin Annotations to use the API data to front-end and Render the Employee Details in Table format.
+- Attended spring security and JWT training session.
+- Learning about Spring security and JWT.
+
+
+Status on 20-05-2025 :: Mitrahsoft
+- Learning about Spring Security - Security configuration, Encrypt the password and Validate user to (Fetch all data and add new user) with authenticated user.
+- Learned about JWT Token - What is JWT Token and Use, Generate JWT Token after Login user.
+- Learned about Spring Security - JWT Generate and Validate.
+- Implemented Spring Security to Employee Management System Task and Tested the Security in this Task.
+
+
+Status on 21-05-2025 :: Mitrahsoft
+- Spring Security added Employee Management System Task.
+
+
+Status on 22-05-2025 :: Mitrahsoft
+- Learned about File Handling to read the CSV file and Store the User details to DB.
+- Adding Validation for Employee Management System Task - added ./csv endpoint (CSV file using Inserting user to DB).
+- Completed Employee Management Task with Spring Security and CSV file User details store on DB.
+- Prepared for Tomorrow's Monthly Review - Spring Annotations and core Java Concepts.
+
+
+Status on 23-05-2025 :: Mitrahsoft
+- Preparing for Monthly Review - spring Boot.
+- Learned about spring security and spring basic concepts
+
+
+Status on 26-05-2025 :: Mitrahsoft
+- Attended Monthly Review and completed - Spring Boot.
+- Learned about review topics and core Java some topics.
+
+
+Status on 28-05-2025 :: Mitrahsoft
+- Learned about previous Spring Boot concepts - CRUD, Advice and etc.
+- Learned about Rest Template, Web client, Feign client and Eureka service.
+- Worked on Spring Boot Micro-services Task using Rest Template, Web client and Feign client.
+
+
+Status on 29-05-2025 :: Mitrahsoft
+- Learned about Monolithic and Microservices Architecture, Implementing Eureka server and client in Microservices, connect two services using Open Feign with Eureka server(service Registry) and API Gateway to merge the two service in single port.
+- Implemented Spring Boot Microservices Task - Eureka server and API Gateway.
+- Learned about How to Implement Spring Security to Microservices task.
+- Learning about How to use Apache Camel Spring Boot for Project.
+
+
+Status on 30-05-2025 :: Mitrahsoft
+- Learned about Apache Camel using File Handling and Rest API creation.
+- Implemented the File Handling using Apache Camel in Spring Boot.
+- Learned about Apache Camel to create the Rest API and folder structure.
+- Setup the Cricketer Detail Task in Apache Camel with spring Boot.
+
+
+Status on 31-05-2025 :: Mitrahsoft
+- Learned about Processor Interface methods and handling the HTTP request and methods.
+- Apache Camel to create Rest API requests - GET, POST, PUT, DELETE.
+- Created the collection from Cricketer Details CRUD Task.
+- Completed the Cricketer Details CRUD Task in Apache Camel with Spring Boot.
+
+
+Status on 02-06-2025 :: Mitrahsoft
+- Added validation to Cricketer Details Task in Apache camel spring boot.
+- Reduced Code from CRUD Operation - Cricketer Details Task.
+- Tested REST API in postman - CRUD Operation Apache camel Task.
+- Completed Cricketer Details CRUD and Handling the Exception.
+- Learned about Database Connection concepts - Hikari Connection pool and properties.
+- Made doc from Hikari Connection Pool properties.
+
+
+Status on 03-06-2025 :: Mitrahsoft
+- Learned about Database Connection pool and HikariCP properties.
+- Recalled the SQL queries and practiced the Queries to Manipulate the Table data.
+- Try to understand the project code - How to write API in Apache camel Spring Boot.
+- Worked on the MBSMID-908 RTA-RTSS Query of Patron Info in the gaming-data-mgmt-api service.
+
+
+Status on 04-06-2025 :: Mitrahsoft
+- Learned about API Apache camel used to Create API with validation and Handling the Exception.
+- Understood the Software Enhancement Request and Software Design Request.
+- Created the Software Design Request (SDR) for MBSMID-908 RTA-RTSS Query of Patron Info in the gaming-data-mgmt-api service.
+- Project KT session video - Remote Desktop connection with username and RSA Token and File Branches.
+
+
+Status on 05-06-2025 :: Mitrahsoft
+- Watching the MBS KT Session video - Project Introduction and Task Flow.
+- Learned about Log points Incoming Request, Outgoing Response, After call API or DB and Befor call API or DB from KT Session video.
+- Try to understand the Project PostRetrieveSlotDetails API endpoint and How It works.
+- Learned about REST API and SOAP API Architecture.
+- Analysis of the implementation for integrating Spring Boot with Kafka.
+
+
+Status on 06-06-2025 :: Mitrahsoft
+- Learned about Apache camel Enterprise Integration Patterns Architecture and Camel Route (File to another Directory).
+- Used all Exchange methods implemented in Apache camel spring boot to created the API.
+- Learned about Apache camel Architecture and camel context life cycle.
+- Learned about Camel Routes, Camel message structure and Camel Exchange with example code.
+- Worked on File manipulation using Apache Camel - Files move to Another package with Filter.
+
+
+Status on 09-06-2025 :: Mitrahsoft
+- Learned about Apache camel endpoints and Routes with simple example code.
+- Learned about Apache camel using Transforming message - ProcessExampleRoute, BeanExampleRoute and TransforExampleRoute.
+- Learned about Apache camel using Handled the Error - defaultErrorHandler, deadLetterChannel, TryCatch exception Handling and Route Configuration.
+- Learned JUnit and implemented in previous Task and Tested the Methods.
+
+
+Status on 10-06-2025 :: Mitrahsoft
+- Learned about integrating Apache Camel with Spring Boot.
+- Learned about Test frameworks - Unit Testing, Mocking and Junit.
+- Learned about Testing annotations with simple example code - @ExtendWith(MockitoExtension.class), @InjectMocks, @Mock and @Test.
+- Used Junit and Mockito in Employee Manager Task to tested sevice.
+- Used Junit and Mockito in Employee Manager Task to tested sevice.
+- Added "getDetails" endpoint to Apache Camel Cricketer_Details_CRUD Task - "localhost:8080/getDetails".
+
+
+Status on 11-06-2025 :: Mitrahsoft
+- Learned about camel components with spring Boot - File, Direct and Rest.
+- Analysic the camel Dependencies for Apache camel Integrate with Spring Boot - Starter(Servlet, Rest, Jackson).
+- Learned about Apache camel spring boot -  Java DSL and Rest DSL.
+- Transforming the Data formats using processors in Apache camel with Spring Boot - File Body and Rest Body.
+- Workout the Apache camel Exception Handling with simple example code - TryCatch and OnException Handlers.
+- Learned about Apache camel using Handling Exception and The Exception Message save as a file using File component.
+- Created User Details API in Apache camel with spring boot - Endpoints("getData", "/addData", "/filter").
+- Implemented Custom Exception Handling in User Details API and Tested the Endpoints in Postman.
+
+
+Status on 12-06-2025 :: Mitrahsoft
+- Apache Camel timer component used to get the External API Response every 10 seconds.
+- Camel-http-starter dependency used to get the External API data and save the API response in local file.
+- Try to understand the project code and tested endpoints in Postman.
+- worked on Software Design Request (SDR) for MBSMID-908 RTA-RTSS Query of Patron Info in the gaming-data-mgmt-api service.
+
+
+Status on 13-06-2025 :: Mitrahsoft
+- Learned about spring boot profile used for application configuration and login based on different environments - development, QA and production.
+- Worked on the MBSMID-997 marketing-datamgmt-api/ PostSSIRFormData mapping correction.
+- Added the Hikari properties in both property files as well as datasource configuration (system-lov-api).
+
+
+Status on 14-06-2025 :: Mitrahsoft
+- Revised the Apache camel spring boot - Rest DSL and Camel Router.
+- Worked on Rest API task in Apache camel spring boot.
+- Created Two API endpoints users and notes - GET, POST and GET by Id.
+- Created Collection for their API in postman and checked the request and response.
+
+
+Status on 16-06-2025 :: Mitrahsoft
+- Added "/api/users/1/notes" API endpoints for Notes-service.
+- Attended Wizz Forex Team Intro Call.
+- To Watch the Wizz Forex project KT session video.
+- Created UTR (Unit Test Result) for RTA-RTSS Query of Patron Info in MBS Project.
+
+
+Status on 17-06-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with the Team Mates of the Wizz Forex Project.
+- To Watch the Wizz Forex project KT session video.
+- Attended the CMS (Card Management System) API Requirement in Wizz Forex Project.
+- Learned about JSP Syntax and revised the HTML and Javascript.
+- Learned about Spring MVC and Setup simple Spring MVC project.
+
+
+Status on 18-06-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with the Team Mates of the Wizz Forex Project.
+- To Watch the Wizz Forex project KT session video.
+- Attended the CMS  clarification session with Team Mates in Wizz Forex Project.
+- Learned about Spring MVC and JSP methods.
+- Spring MVC used to create home controller and form controller to render the JSP file.
+- Created UTR (Unit Test Report)  for RTA-RTSS API in MBS Project.
+
+
+Status on 19-06-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with the Team Mates of the Wizz Forex Project.
+- Completed the Forex Project setup in localhost and change the login password in local.
+- Learned about Git command to Push and Pull the repo to local.
+- worked on Software Design Request (SDR) for M25-049-SDR - Top 500 Patron Profile API in MBS Project.
+- Created UTR (Unit Test Report) for System-lov-api and PostSSIRFormData in MBS Project.
+
+
+Status on 20-06-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with the Team Mates of the Wizz Forex Project.
+- Discussed with senior  about the task from the Wizz Forex Project
+- Worked on CurrencyPlanController - currentPlan and currentPlanDetails
+
+
+Status on 23-06-2025 :: Mitrahsoft
+- Worked on Wizz Forex project adminController CMS.
+- Fixed the issue from Currency Plan details render like table format.
+- Create a new table for currency plan.
+- Almost complete the currency plan edit and update table.
+- Learned about Spring MVC and architecture.
+
+
+Status on 24-06-2025 :: Mitrahsoft
+- Working on Wizz Forex project adminController CMS.
+- Add new currency plan details and update existing currency plan details in Currency Plan Controller.
+- Modified the CUR_01 and  CUR_02 tables like the Currency Plan Model variables.
+- Fixed the issue from generate currency plan id field.
+
+
+Status on 25-06-2025 :: Mitrahsoft
+- Working on the insert new record to DocumentMasterController and CurrencyPlanController task.
+- Added new records in issuance DB's sequence table for CurrencyPlanId rows for In institution_ID - BANK05, BANK06, I0000, I0001 and I0002.
+- Fixed the Wizz Forex project id generate issue from the DB Procedure Function - Id can't generate for the all plans.
+- Completed the Task for Insert new record issue and CurrencyPlanController(add new records, edit existing records) push the project code and send the Pull Request.
+
+
+Status on 26-06-2025 :: Mitrahsoft
+- Setup the Wizz Project in Local.
+- Facing some issues from the local database and stored procedure - Fixed the issue.
+- Worked on the Currency Plan Detail UI page task which was assigned by Zaid (Developer).
+- Completed the Currency Plan task and merged in the Main branch.
+- Checked the new Bank creation and showed on the currency plan menu using super admin username.
+- Started a new task in CMS MCC Block Plan.
+
+
+Status on 27-06-2025 :: Mitrahsoft
+- Worked on the Mcc Block Plan Detail UI page task which was assigned by selvakumar (Developer).
+- Worked on Mcc Plan and WhitelistedMccPlanDetails in WhitelistedMccPlanController task.
+- Fixed issue from MccPlan Details doesn't insert and update - Fixed the issue.
+- Senior developer said some changes in the WhitelistedMccPlan table - Fixed the issue.
+- Completed the MccBlockPlan task.
+
+
+Status on 28-06-2025 :: Mitrahsoft
+- Worked on AdminController MccBlockPlan Task.
+- Fixed the issue from the update the existing whitelisted Mcc plan details.
+- Completed the MccBlockPlan Task and committed and created a pull request.
+
+
+Status on 15-07-2025 :: Mitrahsoft
+- Recall the spring boot - create API with JPA (PostgreSQL).
+- Analysis the project code from wizzpay(forex card) project.
+- Worked on Transaction History service api with Ashok (Senior developer).
+
+
+Status on 16-07-2025 :: Mitrahsoft
+- Worked on wizzpay project - Transaction History API and Exchange API with Ashok (Senior Developer).
+- Modified Transaction History Service based on requirement.
+- Added validation for Transaction History request dto and handle the exception in Global Exception handler.
+- Changed the code like  best practices (catch Exception, constructor Injection and validations) in Transaction History API service and Exchange API service.
+- Decrypt the card number in Transaction History API
+
+
+Status on 17-07-2025 :: Mitrahsoft
+- Worked on wizzpay project - Transaction History API and Exchange API with Ashok (Senior Developer).
+- Modified Transaction History Service - Transaction Search endpoint.
+- Added validation for Exchange API and handle the exception in Global Exception handler.
+- Committed the Transaction History API and make the pull request.
+- Clone the Load service API and created feature/exchange-api.
+- Implemented the exchange api in Load service api (feature/exchange-api).
+
+
+Status on 18-07-2025 :: Mitrahsoft
+- Worked on wizzpay project - Transaction History API ,Exchange API And Balance Posting API with Ashok (Senior Developer).
+- Modified Transaction History Service - Transaction Search endpoint (Added txn_currency filter).
+- Committed the Transaction History API and make the Merge request to develop.
+- Worked on balance posting api - insert new record to led_01 table and credit and debit the balance amount in the acc_02 table.
+
+
+Status on 21-07-2025 :: Mitrahsoft
+- Worked on wizzpay project - Transaction History API ,Exchange API and Balance Posting API.
+- Added Transaction search api (Txn_channel, merchant_name, merchant_city) fields.
+- Commit the Transaction History API and make the Merge request to main.
+- Fixed the balance posting api original_txn_id field to fetch the data.
+- Worked on exchange-api - exchange the money(USD - EUR) with txn_rate.
+- Checked the Load card api and exchange-api request and response.
+
+
+Status on 22-07-2025 :: Mitrahsoft
+- Worked on wizzpay project - Transaction History API ,Exchange API and Balance Posting API.
+- Added Transaction search api (greater_than_equal and less_than_equal) for operation.
+- Commit the Exchange-api and make the Merge request to main.
+- Write test case for Balance posting API.
+- Checked the customer boarding API request and response.
+- Added the balance posting API merge with balance service repo.
+
+
+Status on 23-07-2025 :: Mitrahsoft
+- Worked on the wizzpay project - Transaction History API , M2p-auth API and Balance Posting API.
+- Discussion with team member - Transaction History search API.
+- Added Transaction search api response merchant country code and field validation.
+- Commit the Transaction History API and make the Merge request to main. .
+- Discussion with Amit (Senior Developer) M2p-auth API (send SMS and Email).
+
+
+Status on 24-07-2025 :: Mitrahsoft
+- Worked on the wizzpay project - M2p-auth API ,Exchange-api and Balance service API.
+- Added Transaction search api response merchant country code and field validation.
+- Make change in the Exchange-api balance and current_auth values when exchanging money
+- Commit the Exchange-api and make the Merge request to main.
+- Worked on M2p_auth sms and email sending Task.
+
+
+Status on 25-07-2025 :: Mitrahsoft
+- Worked on the wizzpay project -  load Card Service API, M2p_auth API and Balance service API.
+- Completed the M2p NotificationController - send Email and SMS to customer.
+- Make some changes in the load card service API.
+- Commit the load-card-serive and make the Merge request to main.
+- Balance service API added new API endpoint (crmUserId) - fetch the account balance and send to response.
+- Fixed the Test case for load-card-serive and balance service APIs.
+
+
+Status on 28-07-2025 :: Mitrahsoft
+- Attend the Daily standup - wizzpay project with Team members.
+- Worked on the wizzpay project -  Balance service API.
+- Working on BalanceAuth service - Sufficient and insufficient balance.
+- Update the current auth logic for insufficient account balance.
+- Modified all the URL for balance service controller.
+- Committed and push the change to main Branch.
+- Worked on the balance swapping business logic in the BalanceAuth API of the wizzpay-balanceservice Repository.
+
+
+Status on 29-07-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with Wizz Forex Team mates.
+- Modified the URI for the Exchange API in wizzpay-loadcardservice Repository and committed the changes to the Main branch.
+- Fixed the Test case issue from Load Card Service API.
+- Discussion with Amit(Senior Developer) about Balance Swapping logic.
+- Added the business logic for the balance swapping and Created the Test case as well.
+
+
+Status on 30-07-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with Wizz Forex Team mates.
+- Changed the service name in the pom.xml and renamed the Controller classes for wizzpay-txnservice.
+- Added the Request type based amount Transaction or Reversal logic for balance auth api.
+- Added the SMS and Email alerts business logic in wizzpay-m2p-authorize repository.
+- Implemented the swagger configuration for txnservice api
+
+
+Status on 31-07-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with Wizz Forex Team mates.
+- Added the Swagger Open API implementation and removed the unused classes in the wizzpay-txnservice API.
+- Modified the business logic for Exchange API in txn-service repository.
+- Updated the business logic for the Balance Swapping flow and added the Swagger Open API configuration in balance service Repository.
+
+
+Status on 01-08-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with Wizz Forex Team mates.
+- Updated the Swagger Open API config and Created a new DTO for the ERROR Response in wizzpay-txn-service Repository.
+- Added the TxnId in the logger and updated the ERROR Response in the Swagger Open API configuration in wizzpay-balanceservice Repository.
+- Implemented the Swagger Open API configuration and added the ERROR Response by creating a new DTO in wizzpay-transactionHistory Repository.
+
+
+Status on 04-08-2025 :: Mitrahsoft
+- Attended the Daily stand-up call with Wizz Forex Team mates.
+- Worked on txn-service transaction limit per day for Forex card in TxnLimit service.
+- Modified the Transaction model dto and Added validation for txn-service api.
+- Analysis the limitAuth service for validation for set day limit.
+
+
+Status on 05-08-2025 :: Mitrahsoft
+- Worked on TxnLimitAuth service - checked validation limit while loadAmount in txnservice Repository.
+- Modified the business logic for TxnLimitAuth service and Utility classes.
+- Fixed the issue for acc_02 table - usrModif didn't work after Loaded amount in LoadCardService.
+- Completed  and tested the changes by manually creating the test data in the PostgreSQL DB.
+
+
+Status on 06-08-2025 :: Mitrahsoft
+- Added the Limit Validation  for Load Card Service in wizzpay-txnservice Repository.
+- Added the test cases for the LoadCard API and implemented the Swagger Open API  configuration for Refund Transaction Service  in wizzpay-txnservice Repository.
+- Modified the business logic and test case in the Exchange API.
+
+
+Status on 07-08-2025 :: Mitrahsoft
+- Fixed the swagger Open API configuration and merge conflict in the wizzpay-balanceservice repository.
+- Modified the txnType in the Exchange Service in wizzpay-txnservice repository.
+- Replaced the logger info into debug in wizzpay-balanceservice and wizzpay-txnservice repositories.
+- Created the API request and response document for wizzpay-txnservice, wizzpay-balanceservice and wizzpay-transactionHistory repositories.
+- Fixed the deployment issue in wizzpay-transactionHistory repository.
+
+
+Status on 08-08-2025 :: Mitrahsoft
+- Modified the alpha code to ISO code in the wizzpay-txnservice, wizzpay-balanceservice repositories.
+- Replaced the logger info into debug in wizzpay-balanceservice and wizzpay-txnservice repositories.
+- Created the API request and response document for wizzpay-txnservice, wizzpay-balanceservice and wizzpay-transactionHistory repositories.
+- Fixed the deployment issue in wizzpay-transactionHistory repository.
+- Modified the application yml files for wizzpay-transactionHistory, wizzpay-balanceservice and wizzpay-txnservice Repositories.
+
+
+Status on 09-08-2025 :: Mitrahsoft
+- Modified the alpha code to ISO code in the wizzpay-txnservice, wizzpay-balanceservice repositories.
+- Fixed the test case issue from wizzpay-txnservice repository.
+
+
+Status on 11-08-2025 :: Mitrahsoft
+- Updated the business logic for the Load Card API and Balance service API.
+- Replaced the ALPHA code with ISO code while inserting the data for in the TxnLedger Table for wizzpay-txnservice and wizzpay-balanceservice Repositories.
+- Mapped the ALPHA code instead of ISO code in the TransactionHistory API and optimize the code by removing multiple DB calls in the wizzpay-transactionHistory Repository.
+- Updated the application yml files for wizzpay-mccBlockValidation and wizzpay-cardservice Repositories
+- Added the ExpiryDate, CardAcceptorId, MerchantName, CardHashValue and CurrentDateTime (field12 and field13) while inserting the data in the TxnLedger.
+
+
+Status on 12-08-2025 :: Mitrahsoft
+- Updated the README.md file and added the acq_country_code, authoritization code (FIELD_38) while inserting the record in the TxnLedge for wizzpay-txnservice repository.
+- Replaced the ALBHA code with ISO code, acq_country_code, authorization code (FIELD_38) while inserting record in the TxnLedge and updated the README.md file for wizzpay-balanceservice repository.
+- Added README.md file for wizzpay-transactionHistory repository.
+- Attended the Angular session - Introduction, Type script and sample Angular Application.
+
+
+Status on 13-08-2025 :: Mitrahsoft
+- Updated the application yml and logger for wizzpay-txnservice, wizzpay-balanceservice and wizzpay-transactionHistory repositories.
+- Attended the Angular session - previous class overview and Data binding methods using example Angular Application.
+- Added the filter implementation for displaying the request and response body in logs for wizzpay-txnservice, wizzpay-balanceservice and wizzpay-transactionHistory repositories.
+
+
+Status on 14-08-2025 :: Mitrahsoft
+- Mapped the ALPHA code instead of ISO code in the Transaction Search Filters in wizzpay-transactionHistory repository.
+- Added the business logic for adding txnCurrency in the currency pouch by validating based on the currencyPlanId wizzpay-txnservice repository.
+- Attended the Angular session - Decorators and Directive.
+- Created the API documentation for Transaction history and Txn service APIs
+- Learn about Angular and created a sample application for it.
+
+
+Status on 18-08-2025 :: Mitrahsoft
+- Commented the Limit Validation in the Load Card API in wizzpay-txnservice.
+- Attended the Angular session - Input, output Decorations and Custom Directive.
+- Created the API flow diagram for Balance service API.
+- Updated the business logic if there is no limit plan configuration for wizzpay-txnservice.
+- Added the logger info for identifying whether the txnCurrency has limit plan or not in Load card API.
+
+
+Status on 19-08-2025 :: Mitrahsoft
+- Understand the PCI widget API flow and watch KT video for this API.
+- Worked on PCI widget API - Fixing the application yml files issues.
+- Fixed the issue from PCI widget API controller - data not getting properly in the UI.
+- Modified the JWT parse business logic in the PCI widget API for wizzpay-pciwidget repository.
+- Learn about Angular Input and OutputDecorator for angular Task.
+
+
+Status on 20-08-2025 :: Mitrahsoft
+- Added the validation for validating the card status before proceeding with the Exchange and Loadcard APIs business logic in wizzpay-txnservice.
+- Added the validation for validating the card status before proceeding with the BalancePosting and BalanceAuth APIs business logic in wizzpay-balanceservice.
+- Learn about Angular concepts for task - Input and output Decorator, recall the binding methods and layout.
+- Completed the Employee Details Dashboard Task in Angular.
+
+
+Status on 21-08-2025 :: Mitrahsoft
+- Created test case Balance Auth service in wizzpay-balanceservice repository.
+- Updated the Auth Balance service  transaction and reversal business logic.
+- Worked on Angular Employees details task - changed the layout.
+- Learn about previous Angular session's topics.
+- Stored the reversal logic's unsupported currency in Txnledger.
+
+
+Status on 22-08-2025 :: Mitrahsoft
+- Added the crmUserId as a part of the input fields in the Transaction History Search API for wizzpay-transactionHistory repository.
+- Updated the reversal business logic and added the sweep currency and amount in wizzpay-balanceservice repository.
+- Attended the Angular session - learn about Form Group, Form Array and Form Controller.
+- Find the issue from FxRate converted API URL and changed the URL in application yml files for balance swapping business logic.
+- Implemented the spring boot actuator dependency for Transaction History API.
+
+
+Status on 23-08-2025 :: Mitrahsoft
+- Learn about Data structure and algorithm for Java - Linear Search and Time Complexity.
+- Implemented the Linear search algorithm using the simple tasks - Find Index of array element, Find index of string character and analyze these best and worse cases of time complexity.
+- Learn about Angular Form Group and ng life cycle hooks.
+
+
+Status on 25-08-2025 :: Mitrahsoft
+- Implemented the spring actuator for wizzpay-txnservice, wizzpay-balanceservice and wizzpay-transactionHistory API repositories.
+- Fixed the issue on Set PIN widget screen (key pad changing when focus comes to re-enter PIN field) in Test and Dev Environment.
+- Added the new API for retrieving all pouches associated with the specified client ID.
+- Attended the Angular session - Router, Form Modules and Guards.
+- Fixed the issue from Exchange API while swapping balance getting From account not found.
+
+
+Status on 26-08-2025 :: Mitrahsoft
+- Updated Actuator URL based on the environments in wizzpay-txnservice, wizzpay-balanceservice and wizzpay-transactionHistory repositories.
+- Attended the angular session - Guards types (Can Activate, Can Activate Child, Can Deactivate, Resolve and Can Load).
+- Modified the swagger URL for Local, Dev, Test, Stage and Production in wizzpay-txnservice, wizzpay-balanceservice and wizzpay-transactionHistory repositories.
+
+
+Status on 29-08-2025 :: Mitrahsoft
+- Implemented the Swagger UI and Actuator (Health and Info) in the wizzpay-txnservice and wizzpay-balanceservice repositories.
+- Attended Angular session and learned about @ViewChild and @ViewChildren decorations.
+- Migrated the Txn Service and Transaction History API.
+- Added test cases for wizzpay-txnservice repository.
+
+
+Status on 01-09-2025 :: Mitrahsoft
+- Migrated the Transaction History into Txn service repository and implemented the Swagger UI and Actuator endpoints.
+- Added the Response Headers by creating SecurityConfig and SecurityHeaderFilter classes deployed in DEV.
+- Attended the Angular session - Learn about Observation, Subject and Subject types.
+- Merged the balance service into the card service repository.
+- Added Swagger UI and Actuator in wizzpay-cardservice repository.
+
+
+Status on 02-09-2025 :: Mitrahsoft
+- Fixed the production issue in the application yml files decryption kek in wizzpay-txnservice and wizzpay-balanceservice repositories.
+- Migrated the balance service, card status and card control repositories into the card  service repository.
+- Fixed the test case for Balance service API in wizzpay-cardservice.
+- Implemented Swagger UI and Actuator endpoints for Card Service API.
+
+
+Status on 04-09-2025 :: Mitrahsoft
+- Migrated the authbalance  API into the wizzpay-txnauthservice  repository.
+- Added the test case for Balance Swapping API in wizzpay-txnauthservice
+- Implemented Swagger UI and Actuator endpoints for TxnAuth Service API.
+- Fixed the Lombok build issue in the wizzpay-cardservice repository.
+
+
+Status on 05-09-2025 :: Mitrahsoft
+- Fixed the Request data issue in the validation Card API for wizzpay-cardservice repository.
+- Added the business logic for fetching the Transaction History for multi-card scenarios in wizzpay-txnservice and wizzpay-transactionHistory repositories.
+- Fixed the card service build issue and modified the pom.xml file in wizzpay-cardservice.
+- Modified the Balance swap business logic in the AuthBalance Service API.
+
+
+Status on 06-09-2025 :: Mitrahsoft
+- Added the sweepCurrency and sweepAmount in the response for Balance Swapping API.
+- Learn about previous Angular class concepts - Form Group, Decorators, Directives, viewChild, Subject and Observation.
+- Updated the balance and availablebalance while Reverse for authBalance API in wizzpay-txnauthservice repository.
+
+
+Status on 08-09-2025 :: Mitrahsoft
+- Added the fxRate, sweepCurrency, sweepAmount in the response for Balance Swapping API in wizzpay-txnservice.
+- Added the log4j2 implementation in the wizzpay-txnservice and wizzpay-cardservice repositories.
+- Fixed the balance show in the response of both FetchByKitId and FetchByCrmUserIdAndKitId APIs in wizzpay-cardservice.
+
+
+Status on 09-09-2025 :: Mitrahsoft
+- Added the business logic for the statusCode field based on the provided response code in wizzpay-txnservice and wizzpay-transactionHistory repositories.
+- Remove the sweepCurrency and sweepAmount fields  from response while doing the reverse the transaction in the Balance Swapping API.
+- Modified the Data type numeric(16,2) for txnAmount and billAmount in TxnLedger entity class.
+
+
+Status on 10-09-2025 :: Mitrahsoft
+- Updated the Balance Swap business logic and removed the sweepCurrency and sweepAmount fields during reversal in wizzpay-txnservice repository.
+- Started the Angular Library Management System task - Created the angular application with Books, Authors, Borrowers, Borrowing components.
+- Modified the business logic for RefundTransaction API, fixed the external API call url and added RestTemplate fetch the feeAmount while hitting the. refund API endpoint.
+
+
+Status on 11-09-2025 :: Mitrahsoft
+- Updated the Exchange  API business logic, added the fee calculations using fee_05 table with columns fix_fee and rate in wizzpay-txnservice repository.
+- Modified the business logic for RefundTransaction API, added validation for card Activate or not.
+- Updated the Balance swap logic - Added Fee calculations logic in wizzpay-txnauthservice.
+
+
+Status on 12-09-2025 :: Mitrahsoft
+- Added the validation for Balance Swapping API with txnType and txnChannel (Insufficient Balance Error) in wizzpay-txnauthservice.
+- Modified the Exchange API business logic with FixFee or rate getting from Fee_05 table based applied the FeeAmount for fromAmount (Debited Amount) and insert the FeeAmount  to Txnledge (Transaction History) table.
+- Implemented the FeeApply business logic in both Exchange API and Balance Auth API in the wizzpay-cms repository.
+- Completed the Refund Transaction API.
+
+
+Status on 13-09-2025 :: Mitrahsoft
+- Modified the Refund API business logic and raised the Merge Request.
+- Updated the Balance Posting business logic and fixed the test case issue.
+- Updated the log4j2.xml for txn-service, cardservice and txnauthservice APIs.
+- Merged the txnauthservice, txn-service and cardservice API changes to CMS mono repository and tested this all APIs.
+
+
+Status on 15-09-2025 :: Mitrahsoft
+- Worked on Balance Swapping API for Fee Apply Calculation business logic.
+- Added the test cases for Balance Swapping API success and failure responses.
+- Created the documentation for CMS APIs for the Txn-service and Txnauthservice  repositories.
+- Completed Fee Apply business logic for Balance Auth service and raised the PR.
+
+
+Status on 16-09-2025 :: Mitrahsoft
+- Updated the Balance Inquiry business logic for BalanceAuth service in the wizzpay-txnauthservice repository.
+- Tested the CMS API and verified in DEV and TEST environments with AWS Lens.
+- Created the documentation for BalanceAuth, BalancePosting, Exchange, LoadCard and Refund APIs.
+- Modified the Balance Swapping business logic in the wizzpay-txnauthservice.
+
+
+Status on 17-09-2025 :: Mitrahsoft
+- Modified the Balance Inquiry transaction type for the AuthBalanaceSevice API and raised the PR.
+- Fixed the Balance Auth with transaction type = 30, getting Insufficient Balance error in the wizzpay-txnauthservice.
+- Worked on the Library Management System task using Spring Book (backend).
+- Created the Author, Borrower and Book endpoints with create, edit, delete APIs for the Library Management Service.
+
+
+Status on 18-09-2025 :: Mitrahsoft
+- Added the realisationRate field for Exchange API request and stored the realisationRate into Txn Ledger (led_01) table.
+- Modified the Actuator health endpoints and hidding the application path, database type and disk usage.
+- Worked on Library Management task using Angular and Spring Boot.
+- Learn about Java Concept - Varargs and Multi threading concepts.
+
+
+Status on 19-09-2025 :: Mitrahsoft
+- Added the realisation_rate field for the Exchange Transaction request and stored the Exchange Transaction details with fee_amount and realisation_rate fields in the Txn Ledger and deployed to the DEV and TEST environment.
+- Fixed the cross-currency Fee Apply issue during balance swapping. Fee Apply was not applied in the Balance Auth API in the TEST environment.
+- Updated the Card Service business logic to check the balance and also display zero balance currencies.
+- Modified the application yml files to set show_sql=false for the txn-service and cardservice repositories.
+
+
+Status on 20-09-2025 :: Mitrahsoft
+- Learn about  DSA concepts and used to solve the searching problems (Linear and Binary).
+- Modified the Actuator response for the txn-service API.
+- Worked on a Library Management task using Angular and modified the UI.
+
+
+Status on 22-09-2025 :: Mitrahsoft
+- Modified the Balance Auth API  application.prod file - Fx Rate username and password.
+- Modified the Actuator endpoints and responses (Health and Info) in the Txn Service and Card Service.
+- Tested the Exchange, Txn Service and  Balance Posting APIs in the MAIN branch and added the missing line of code.
+- Modified the application Yml files to set show_sql to false for the Transaction Auth Service.
+
+
+Status on 23-09-2025 :: Mitrahsoft
+- Implemented the Notification scenario for the Load Card Service API and raised the PR.
+- Fixed the test case for the Transaction Service API.
+- Modified the health monitoring for the Card Service and Transaction Service APIs.
+- Fixing the unsupported currency issue in the production TxnAuth service.
+- Reviewed the Grafana integration document to implement it in the project
+
+
+Status on 24-09-2025 :: Mitrahsoft
+- Add min_rate instead of realisation_rate in the Balance Swap API.
+- Resolved merge conflicts related to the Load Card API in the wizzpay-txnservice.
+- Implemented the unsupported currency validation and sweepCurrency as ISO code.
+- Updated the transactionDttm field to use IST instead of UTC for the data format.
+- Included the txnDateTime field in the notification webhook payload for the Load Card API.
+
+
+Status on 25-09-2025 :: Mitrahsoft
+- Implemented the Cross Currency Fee logic for the currency which is not present in the pouch.
+- Converted the ALPHA code into ISO code for the sweepCurrency.
+- Modified the business logic for Balance Posting API.
+- Completed the Balance Auth API for the Wizzpay-txnauthservice and raised PR.
+
+
+Status on 26-09-2025 :: Mitrahsoft
+- Modified the transaction type and updated the Billing Currency and Billing Amount fields.
+- Added the Balance Swap logic when Txn Currency has insufficient balance in txnauthservice.
+- Tested the Balance Auth APIs for all transaction and reversal logic cases.
+- Fixed the test case issue for the Transaction History service and Balance Swap APIs.
+
+
+Status on 27-09-2025 :: Mitrahsoft
+- Fixed the queries mentioned by the QA Team regarding the balance swap business logic.
+- Updated the Balance Posting business logic in wizzpay-cardservice.
+- Tested the Balance Auth and Balance Posting APIs logic in Postman.
+
+
+Status on 29-09-2025 :: Mitrahsoft
+- Modified the Balance Auth business logic when both Bill Currency and Txn currency are the same.
+- Added the cash withdrawal for cross currency fee calculation.
+- Fixed the build issue for the wizzpay-txnauthservice.
+
+
+Status on 30-09-2025 :: Mitrahsoft
+- Completed the WIZZ-419 Task - Enable to Cross Currency for ATM cash withdrawal with ATM fee and POS.
+- Fixed the build issue for the wizzpay-txnauthservice.
+- Tested the Balance Auth APIs for all transaction and reversal logic cases.
+- Modified the Balance Auth business logic and pushed the task/balanceSwapFix branch.
+
+
+Status on 01-10-2025 :: Mitrahsoft
+- Set up the HIT PROMO project locally.
+- Analyze the HIT promotional products site.
+- Reviewed and revised TypeScript, Angular, and Java concepts for the HIT PROMO project.
+- Reviewed Angular concepts such as data binding, templates, directives, services, and dependency injection.
+- Studied Angular HttpClient and implemented API fetching using HttpClient to display data in the UI.
+
+
+Status on 03-10-2025 :: Mitrahsoft
+- Installed the required software for the HITPROMO project.
+- Watch the HIT Promotional Product project introduction video.
+- Cloned the project from Bitbucket repositories and performed an analysis of the Java and Angular code.
+- Learned about the Gradle build tool for Spring Boot and created a Spring project using Gradle with Kotlin DSL.
+
+
+Status on 04-10-2025 :: Mitrahsoft
+- Tested all balance swapping logic and verified the results.
+- Prepared detailed documentation for the Balance Auth Service API.
+
+
+Status on 07-10-2025 :: Mitrahsoft
+HitPromo - Java/Angular
+- Analyzed both frontend and backend repositories
+- Fixed the build issues in the Java repositories and successfully run the application.
+- Added the environment files in the order-entry-frontend (Angular) repository.
+
+
+Status on 08-10-2025 :: Mitrahsoft
+HitPromo - Java/Angular
+- Analyzed the order-entry-frontend (Angular) repository.
+- Created a Postman collection for the po_pdf_automation controllers.
+- Learned about Angular concepts such as standalone folder structure and routing.
+- Studied RxJS concepts, including observables, observers, subscriptions, and operators.
+
+
+Status on 09-10-2025 :: Mitrahsoft
+HitPromo - Java/Angular
+- Continuously analyzed the order-entry-frontend (Angular) application code.
+- Completed security policy acceptance for Hit Promotional Products (1 of 1 tasks) — verified via Vanta.
+- Created the UserDetails component and integrated an external API to fetch and display user details in the UI.
+- Studied Angular Material and integrated it into the UserDetails component for improved functionality and UI.
+
+
+Status on 10-10-2025 :: Mitrahsoft
+HitPromo - Java/Angular
+- Continuously analyzed the order-entry-frontend (Angular) application code.
+- Worked on the SOF-1439 New endpoint to return an AI order to detailing by po number and customer number Ticket.
+- Fixed the build issue in the hit-rest-api, completed the implementation and tested it successfully.
+- Reviewed and analyzed the documentation for the new Project Resource Planning tool to understand its features and workflow.
+
+
+Status on 11-10-2025 :: Mitrahsoft
+HitPromo - Java/Angular
+- Continuously analyzed the documentation for the new Project Resource Planning tool to understand its features and workflow.
+- Recalled Java core and Spring Boot concepts.
+
+
+Status on 13-10-2025 :: Mitrahsoft
+HitPromo - Java/Angular
+- Continuously analyzed the documentation for the new Project Resource Planning tool to understand its features and workflow.
+- Completed the SOF-1439 New endpoint to return an AI order to detailing by po number and customer number Ticket and raised the PR.
+- Currently working on Resource Planning Project setup.
+
+
+Status on 14-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Setup the AdminController (Spring MVC) in the local environment.
+- Worked on WIZZ-499: Mismatch in response for TxnHistory API and Get User Details ticket.
+- Added comments for the WIZZ-499 ticket and informed QA about the issue.
+- Fixed CMS – For Load Money, In-app Exchange, and Refund/Withdraw Cash transactions, ensured that the current_balance is logged in the led_01 table.
+
+
+Status on 15-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Set up the AdminController (Spring MVC) in the local environment and analyzed its code flow.
+- Modified the application run configuration files and resolved the build issue.
+- Worked on a new feature in the AdminController and added the Manual Balance Posting menu.
+- Almost finished with the Manual Balance Posting UI — just need to make a few UI adjustments.
+
+
+Status on 16-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 541
+- Updated the MTI business logic in the Transaction History API.
+- Added the service name while inserting records into the TxnLedger table in the LoadCard and Exchange APIs.
+- Fixed the build issue by modifying the POM files in the wizzpay-txnservice repository.
+WIZ - 460
+- Fixed the edit button issue and fetched the available currencies from the Account table for the Transaction Currency selection
+- Implemented role permission control for accessing the Manual Balance Posting screen.
+
+
+Status on 17-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 460
+- Added a date range filter to the transaction search feature and updated the table to display the filtered results.
+- Cleaned up unwanted code and comments, and optimized AdminController repository.
+- Updated the external API URL for Balance Posting and fetching currency based on kitId in Dev, Test, Stage, and Prod environments.
+- Implemented role-based permission control for accessing the Manual Balance Posting screen in Dev and Test environments.
+- Completed Manual Balance Posting screen in AdminController and raise PR successfully verified in DEV environment.
+
+
+Status on 22-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 556
+- Fixed the NullPointerException in the Exchange API when retrieving data from TxnLedger and updated the log information.
+- Modified the logger pattern for TxnService, CardService, TxnAuthService, and M2AuthService.
+- Successfully completed the WIZ-556 ticket and submitted a pull request for deployment to production.
+WIZ - 460
+- Modified the Manual Balance Posting form fields and fixed the filter issue when using cardPackId.
+
+
+Status on 23-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Added the graceful shutdown implementation for the wizzpay-cms repositories.
+- Added the logger implementation for TxnAuthService, included filter logs, and removed unnecessary logs.
+WIZ - 460
+- Implemented a new input filter for transaction filtering based on crmUserId.
+- Updated manualBalancePosting-fields.jsp to display rrn, txnId, and txnRemark fields, and enabled editing for txnRemark.
+- Updated the Balance Posting API to insert TxnRemark as field_43, along with service_name and current_balance in the TxnLedger record.
+- Modified the transaction filtered list table column name from  Transaction Date/Time  to  Transmission Date/Time.
+
+
+Status on 24-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Implemented graceful shutdown and logger changes, applied them to the feature/JIRA_557 branch, and pushed the updates.
+WIZ - 460
+- Enhanced the transaction filter by adding crmUserId and removing cmsUserId to align with the updated filtering requirements.
+- Modified the label for the date range filter, added TransmissionDttm to the popup fields, and made TransmissionDttm editable.
+- Added a new column named ‘Transaction Type’ as a description in the Transaction list.
+- Added service_name and set txnRemarks as MerchantName in the Balance Posting API.
+- Modified the logic to convert the txnRemarks field to uppercase before inserting records into the database.
+
+
+Status on 28-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 560
+- Added sweepCurrency and sweepAmount fields to the Transaction History API response.
+- Added null checks and validations for billingAmount and sweepAmount in the TxnLedger entity.
+WIZ - 460
+- Added the Current Balance input field in the Manual Balance Posting screen UI
+- Fixed an issue in the Balance Posting API where clientId or kitId was being sent as an empty value.
+- Rearranged the field placements in the Manual Balance Posting screen UI.
+- Tested the Balance Posting API using the Manual Balance Posting screen in the DEV environment and successfully posted the balance.
+
+
+Status on 29-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Updated the business logic for the Refund Transaction API.
+- Updated the rrn and txnId for the Load Card API and fixed the build issue.
+WIZ - 460
+- Modified the base URL of the Manual Balance Posting screen and implemented balance posting using the AdminController service.
+- Created new endpoints for the Manual Balance Posting screen to post and fetch balance details using kitId.
+- Mapped the balance details for transaction currency and current balance, and rendered the data into the input fields.
+
+
+Status on 30-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 561
+- Added the txnOrgData field for Exchange, LoadCard, CustomerBoading and BalancePosting services while inserting records into the TxnLedger.
+WIZ - 570
+- Inserted the Balance Posting reports into the Audit Log table (MIS_01) using the AdminController during Manual Balance Posting.
+- Updated the base URL in the Manual Balance Posting screen and retrieved balance details using AdminController.
+- Completed the WIZ-570 ticket, tested the Balance Posting API using the AdminController Manual Balance Posting screen and verified it is working successfully in both DEV and TEST environments.
+WIZ - 584
+- Added the ATM Fee Threshold column, retrieved the ATM Fee Threshold values from the CRD_06 table, and rendered them on the Device Plan screen.
+
+
+Status on 31-10-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Fixed the internal server error in the LoadCard API by correcting the data type mismatch.
+- Fixed the Load Card API to ensure minimal data is saved in the TxnLedger when an error response is received from the API.
+- Added the sweepCurrency and sweepAmount fields to the Transaction History API response and deployed the changes to the main branch.
+WIZ - 584
+- Added the ATM Fee Threshold column, retrieved the ATM Fee Threshold values from the CRD_06 table, and rendered them on the Device Plan screen.
+- Mapped the ATM Fee Threshold input field in devicePlan.jsp and updated the threshold value as per the requirement.
+
+
+Status on 01-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Added FromCurrency and ToCurrency validation before performing balance exchange in the Exchange API.
+- Resolved the internal server error in the LoadCard API and tested the insertion of both success and failure messages into the TxnLedger.
+- Updated the Manual Balance Posting UI to set the default transaction currency, fetch the current balance, and properly map the related input fields.
+
+
+Status on 03-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Resolved the internal server error in the LoadCard API and added validation logic for the Refund and TxnHistory APIs.
+- Fixed build issues by updating test cases, removing unwanted code, and adding error logs in TxnService.
+WIZ - 570
+- Added card validation to the Balance Posting API and updated the Manual Balance Posting UI.
+WIZ - 584
+- Added the ATM Fee Threshold column, retrieved the ATM Fee Threshold values from the CRD_06 table, and rendered them on the Device Plan screen.
+- Mapped the ATM Fee Threshold input field in devicePlan.jsp and updated the threshold value as per the requirement.
+
+
+Status on 04-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Inserting the crmUserId into the TxnLedger while performing Exchange, Load, and Refund transaction APIs.
+- Fixed the build issue by modifying the test cases for LoadCard and Refund Transaction APIs.
+- Fixed the PciWidgetService Get Card Details API by updating the JWT validation logic.
+- Adding Grafana implementation to the PciWidgetService repository for API performance monitoring.
+WIZ - 570
+- Added the Original Transaction Amount field and rearranged several fields in the Manual Balance Posting screen. Also inserted crmUserId into the TxnLedger during balance posting.
+
+
+Status on 05-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 604
+- Fixed the multi-currency load amount issue for specific kitId in the Load Card API.
+- Updated the batch number handling for Load Card and Exchange transactions while creating the currency pouch in the ACC_02 table.
+WIZ - 603
+- Worked on CMS - When transaction history search is done based on currency then response needs to account for sweep currency task.
+- Updated the Transaction History filter business logic as per the QA team’s requirements.
+
+
+Status on 06-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Resolved the merge conflicts and push the changes into MAIN branch.
+- Currently working Grafana implementation in the PciWidgetService.
+WIZ - 604
+- Updated the loaded transaction balance amount to display with two decimal points and fixed the multi-currency load amount issue in the Load Card API.
+WIZ - 603
+- Modified the txnCurrency filter logic based on mobile backend requirements.
+- Completed the WIZ-603 Ticket and deployed into DEV and TEST environments.
+
+
+Status on 07-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 579
+- Worked on the Customer Care screen to display confirmation messages after card actions — showing appropriate messages when a card is activated, inactivated, or suspended.
+- Added the reason drop down field for the customer case screen UI.
+- Implemented audit logging for the Customer Care screen — actions are now recorded in the HOT_01 and MIS_01 tables.
+WIZ - 578
+- Worked on Customer Care can unblock the card which is blocked permanently task.
+- Implemented validation for card status to enable or disable the Activation, Inactive, Suspend, and Block buttons in the Customer Care UI.
+
+
+Status on 10-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Added a reason field to the Card Block screen and updated the selected reason into the HOT_01 table.
+- Added popup messages to the Customer Care screen to display after activating, deactivating, suspending, or blocking a card.
+- Updated the AdminController Card Status screen UI and implemented validations based on the card status.
+- Resolved build issues and merge conflicts while pushing the latest changes.
+- Completed the WIZ-578, WIZ-579, and WIZ-609 tasks and raised the pull request.
+
+
+Status on 11-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Fixed the issue where Audit Log entries were not displaying the primary_key, column_name, and old_data columns when updating the blocked card reason.
+- Resolved the NullPointerException that occurred during card activation.
+- Added button enable/disable validation based on the Replaced Card status in the Customer Care screen UI.
+- Updated the AdminController Card Status screen UI and removed unwanted code from the Customer Care service implementation.
+- Completed the WIZZ-587 ticket changes and deployed them to the DEV and TEST environments.
+
+
+Status on 12-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Added Grafana integration for the wizzpay-txnservice repository.
+- Created the TxnMetricsService for OpenTelemetry configuration and added metric labels to capture success and error information for the Exchange, LoadCard, and Refund Transaction APIs.
+- Verified the TxnService Grafana metrics labels — txn_exchange_success_total, txn_exchange_error_total, txn_loadcard_success_total, txn_loadcard_error_total, txn_refund_success_total, and txn_refund_error_total — and confirmed that the records are displayed correctly on the DEV Grafana dashboard.
+- Created the project documentation for the Wizzpay-Forex Card project.
+- Completed the Grafana implementation for the Exchange, LoadCard, and Refund Transaction APIs.
+
+
+Status on 13-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Updated the TxnMetricsService for OpenTelemetry configuration and metric labels to capture success and error information for the Exchange, LoadCard, and Refund Transaction APIs.
+- Analyzed the Grafana dashboard and reviewed the TxnService graphs and related details.
+- Updated the Manual Balance Posting API to remove the insufficient balance popup message from the Balance Posting flow.
+
+
+Status on 14-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Removed the FxRate API for the Balance Swapping API.
+WIZ - 643
+- Worked on CMS- Remove balance validation for manual debit balance posting transactions ticket.
+- Updated the business logic of the Manual Balance Posting to display the balance in negative.
+- Updated the current balance amount to display with two decimal points in Manual Balance Posting API.
+- Added validation in the Manual Balance Posting screen to ensure txnAmount accepts only up to 2 decimal places.
+- Completed the WIZ-643 Ticket and push changes into DEV and TEST environment.
+
+
+Status on 15-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Resolved the NoSuchElementException in the FxRate Service for the TxnAuthService API and raised the PR.
+- Tested the Balance Swapping API in the local environment and created the Postman collection for CMS repository APIs.
+
+
+Status on 17-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Created the CMS repositories API collection and updated the API request payloads for the TxnService, CardService, and TxnAuthService APIs.
+- Analyzed the Auth Balance implementation code flow and identified the APIs that were causing internal server errors.
+- Tested the Exchange, LoadCard, and Refund Transaction APIs, and prepared the request/response documentation including the error responses for each API.
+
+
+Status on 18-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Resolved the Internal Server Error caused by an unsupported currency within the LoadCard Transaction API.
+- Modified the LoadCard Transaction API response to include the multi-currency error responses
+WIZ - 642
+- Worked on the CMS task to log the realisation_rate during the balance sweep process.
+- Added the realisation_rate to the Balance Auth API response and logged the value in the TxnLedger.
+- Completed the CMS task to log the realisation_rate during the balance sweep, and deployed the changes to the DEV and TEST environments.
+
+
+Status on 19-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 658
+- Worked on the CMS task to ensure MTI 0120 STIP entries are not displayed in the Card Statement.
+- Updated the Transaction History mapping filter to remove MTI 0120 from the Transaction History API response.
+- Completed the WIZ-658 ticket and pushed the changes to the DEV and TEST environments.
+WIZ - 655
+- Worked on the CMS multi-currency Load Card issue task.
+- Added the currencyErrorCode field to the Load Card API response and listed the error codes for the multi-currency scenario.
+- Resolved the multi-currency Load Card issue and pushed the changes to the task/WIZ-655 branch.
+
+
+Status on 20-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 655
+- Added logger for the Load Card Service in the TxnService repository.
+- Resolved the deployment issue for the TxnService and verified the service is running fine.
+- Added the Grafana implementation for Exchange, LoadCard and Refund Transaction APIs.
+- Resolved the Multi currency load card issue in the Txn Service and raised the PR.
+WIZ - 659
+- Updated the validation for the dailyVel input field in the Limit Plan screen
+
+
+Status on 21-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Revised Java Collections and learned about Multithreading concepts.
+WIZ - 655
+- Resolved the internal server issue for the Load Card API and raised the PR.
+WIZ - 614
+- Worked on the AdminController session management and addressed the memory pressure issues.
+- Analyzed the AdminController session management documentation (SESSION_MANAGEMENT_ANALYSIS.pdf).
+- Integrated the Redis configuration for the AdminController service.
+
+
+Status on 24-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 614
+- Worked on the AdminController session management and addressed the memory pressure issues.
+- Implemented the SessionCleanupInterceptor and SessionSizeMonitor for the AdminController.
+- Added cleanup calls in the download methods of report controllers (cleanup after download) for AuditReportController, TransactionReportController, TxnReportController, AmlReportController, DailyBalanceController, and CommissionReportController.
+
+
+Status on 25-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 614
+- Worked on the AdminController session management and addressed the memory pressure issues.
+- Analyzed the AdminController session memory management documentation (MEMORY_LEAK_ANALYSIS.pdf).
+- Updated the SessionCleanupInterceptor and SessionSizeMonitor files and added logger for the AdminController
+- Resolved the session memory pressure issue in the AdminController and raised the pull request.
+
+
+Status on 26-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 680
+- Worked on the PCIWidget : PROD Getting error while calling set pin service task.
+- Resolved the DecodingException issue in the PCI Widget and added the Grafana metrics.
+- Completed the WIZ-680 ticket and pushed the changes to the DEV and TEST environments.
+WIZ - 661
+- Analyzed the Transaction Limit screen and the validation changes for the AdminController screen task.
+
+
+Status on 27-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Added the ALL(CLSS, ECOM, POS) option in the Txn Limit Plan TxnChannels field.
+- Resolved the DecodingException and Invalid JWT token forma issue in the PCI Widget.
+- Updated the set acq_country_code as 356 when inserting records into TxnLedger.
+
+
+Status on 28-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 665
+- Worked on the LimitAuth changes for Transaction limit modification task.
+- Updated the validation logic for LimitAuthService in TxnAuthService and raised the PR.
+WIZ - 683
+- Worked on the CMS - Unable to post balance for blocked card issue.
+- Implemented the replaced-card validation logic for Manual Balance Posting.
+- Updated the Manual Balance screen to fetch balance using the kitId API.
+- Completed the WIZ-683 ticket and pushed the changes to the DEV environment.
+
+
+Status on 29-11-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Updated the Manual Balance Posting screen fields based on the replaced-card validation.
+- Fixed the build issue and tested the Balance Posting functionality using the AdminController service.
+
+
+Status on 01-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 686
+- Worked on the Issues reg. realisation_rate in led_01 ticket.
+- Logged the exchange_rate and realisation_rate values for Debit Exchange entries, and logged the realisation_rate without rounding during Exchange transactions.
+WIZ-683
+- Worked on the CMS - Unable to post balance for blocked card task.
+- Updated the validation logic for replaced cards and blocked cards in the Manual Balance Posting module, as per the requirement
+WIZ-665
+- Updated the LimitAuth changes for the Transaction limit service.
+WIZ-614
+- Created the documentation - Memory Leak Analysis Implementation for the AdminController.
+
+
+Status on 02-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 665
+- Worked on LimitAuth changes for Transaction limit modification ticket.
+- Analyzed the M2P authorize transaction and reversal code flow, and updated the business logic for the reversal case.
+- Implemented the reversal-limit functionality in the M2P Auth Service and raised the PR.
+WIZ - 670
+- Analyzed session manager, memory pressure and Redis redis implementation documentations for Admin controller.
+
+
+Status on 03-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 683
+- Reverted back the Admin controller limit changes in the Limit Plan screen for production.
+WIZ - 665
+- Resolved the issue where M2P transaction balances were not being updated correctly in the CRD_09 and CRD_10 tables.
+- Updated the Limit tables for the M2P transaction and reversal cases based on the balance swapping logic.
+WIZ - 680
+- Implemented a retry mechanism in the PCIWidget service to handle M2P Set Pin API failures.
+
+
+Status on 04-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Reverted the Multi currency load card issue changes in the Txn Service.
+- Analyzed session manager, memory pressure and Redis redis implementation documentations for Admin controller.
+- Worked on the WIZ-704, Session Refactoring Module 4 implementation and commit the change into task/session-refactoring branch.
+
+
+Status on 05-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 704
+- Worked on the WIZ-704, Session Refactoring Module 4 implementation.
+- Analyzed the MODULE_04_PLAN_MASTERS.pdf documentation for the Plan Master cache implementation.
+- Removed the usage of sessionInfo from all Plan Masters controllers (around 15 files) as part of the cleanup.
+- Created a database call to retrieve the row data and updated the pagination request payload.
+
+
+Status on 08-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 704
+- Removed the usage of sessionInfo from all Plan Masters controllers 3 files as part of the cleanup.
+- Added the Caffeine cache implementation for the Plan Master services.
+- Resolved the merge conflicts in the Admin Controller service.
+- Completed the WIZ-704, Session Refactoring Module 4 implementation and push the changes into task/session-refactoring branch.
+- Worked on the WIZ-704, Session Refactoring Module 5 implementation.
+- Analyzed the MODULE_05MODULE_05_SESSION_CLEANUP.pdf documentation for the session cleanup implementation.
+- Created the /sessionStats.htm endpoint in the Admin module to display session logging records.
+
+
+Status on 09-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 704
+- Updated the Caffeine cache implementation for the Plan Master services.
+- Worked on the WIZ-704, Session Refactoring Module 5 implementation.
+- Analyzed the MODULE_05MODULE_05_SESSION_CLEANUP.pdf documentation for the session cleanup implementation.
+- Fixed the merge conflicts in the Admin Controller service.
+- Added the Redis implementation for the Admin Controller service.
+- Resolved the Build issue in the Admin Controller service.
+
+
+Status on 10-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 704
+- Updated the Redis implementation for the Admin Controller service.
+- Resolved the Build issue in the Admin Controller service.
+- Updated the application properties configuration used for the Redis implementation.
+- Fixed the Redis configuration issue and pushed the changes to the task/session-refactoring branch.
+- Checked the Balance swapping API issue logs and created the document for that issue.
+
+
+Status on 11-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Updated the metrics labels for the TxnService, PCIWidget and Customer Boarding services and raised the PR.
+WIZ - 704
+- Fixed the JasperReportsPdfView issue in the Admin Controller service.
+- Resolved the build issue for the AdminController service and successfully ran the application locally.
+- Updated the SessionMonitorController and added a new endpoint for the Redis session configuration.
+- Resolved the application runtime issue in the AdminController and pushed the changes to the task/session-refactoring branch.
+- Completed the WIZ-704 ticket (Module 4 and Module 5) and moved it to QA.
+
+
+Status on 12-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+WIZ - 721
+- Worked on the AdminController : Phase 1 ( code vulnerabilities) task.
+- Resolved the vulnerabilities by updating the jsoup, Gson, and Apache POI versions in the AdminController.
+- Completed the WIZ - 721 Ticket and pushed the changes into task/Vulnerabilities branch.
+WIZ-704
+- Updated the SessionMonitorController based on the code review report and push the latest changes into task/session-refactoring branch.
+
+
+Status on 13-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Worked on the retry mechanism in the PCIWidget service to handle M2P Set Pin API failures.
+- Completed the retry mechanism in the PCIWidget and push the changes into task branch.
+- Analyzed the code flow for the Redis session implementation in the AdminController service.
+
+
+Status on 15-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Updated the retry mechanism for the M2P set-PIN API call and enhanced the logger in the PCIWidget set-PIN API.
+- Analyzed the code flow for the Redis session implementation in the AdminController service.
+- Resolved the Redis session key display issue by modifying the filter configuration in web.xml.
+
+
+Status on 16-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Created Swagger configuration documentation for the TxnService, CardService, and TxnAuthService and shared it.
+- Updated the Swagger configuration request example values based on the environment(DEV, TEST and PROD).
+- Continuously analyzing the code flow for the Redis session implementation in the AdminController service.
+- Checked the M2P Auth transaction failure issue, identified the cause, and shared the details with Manick (Senior Developer).
+
+
+Status on 17-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Resolved the health issue in the TxnAuthService and fixed the M2P auth limit issue.
+- Fixed merge conflicts in the TxnService while merging multi-currency load changes into the feature/dev branch.
+- Modified the Swagger request example values in the TxnService API based on the environment (DEV, TEST, and PROD).
+- Tested the M2P Auth Transaction API for the limit-related issue, updated the JIRA ticket(WIZ-728), and moved it to QA.
+
+
+Status on 18-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Prepared implementation documentation for the updates related to health and limit issues in the TxnAuthService.
+- Analyzed the production issue related to transaction failures with response code 96.
+- Tested the health endpoints of the TxnService, TxnAuthService, CardService and M2P-Auth services.
+
+
+Status on 19-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Created implementation documentation for the updates related to reversal limit issues in the M2p-auth service.
+- Worked on the reversal limit issue in the TxnAuth and M2P-Auth services.
+- Implemented the reversal-limit functionality in the M2P Auth Service and push the changes into task/healthFix branch.
+- Completed the reversal limit implementation and tested it in the TEST environment.
+
+
+Status on 22-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Updated the reversal limit handling so that limits are now managed by the M2P-Auth service instead of the TxnAuth service.
+- Updated the reversal limit save functionality in the M2P-Auth service, pushed the changes to the task/healthFix branch, and deployed them to the DEV and TEST environments.
+- Fixed the reversal-limit save functionality in the M2P Auth Service and TxnAuth service.
+- Completed the limit related changes in the M2P Auth Service and deployed in DEV and TEST environment.
+
+
+Status on 23-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Updated the reversal limit handling so that limits are now managed by the M2P-Auth service instead of the TxnAuth service.
+- Created the documentation for the M2P Auth limit related changes and shared it.
+- Updated the reversal limit save functionality in the M2P-Auth service, pushed the changes to the task/healthFix branch, and deployed them to the DEV and TEST environments.
+- Completed the WIZ-734 ticket and the M2P-Auth limit changes for both transaction and reversal cases, and moved it to QA.
+
+
+Status on 24-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Worked on the M2P Auth limit issue for both transaction and reversal cases.
+- Modified the date data types for the CardTotalActivity columns (startPeriodDate and endPeriodDate) to resolve the UTC format issue.
+- Commented out the CardTotalActivity validation for reversal and reset scenarios in the TxnAuthService (Utility.java).
+- Updated the reversal limit save functionality in the M2P-Auth service, pushed the changes to the task/limitFix branch.
+- Completed the M2P Auth limit fix for both transaction and reversal cases, tested it locally, and moved it to QA.
+
+
+Status on 26-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Analyzed the code implementation of the wizzpay-txnservice and wizzpay-cardservice.
+- Created the monthly working-hours timesheet Excel sheet and updated the timesheet in the portal.
+- Prepared documentation for the Exchange, Load Card, Refund, Transaction Search Filter, and Manual Balance Posting APIs.
+- Converted the Manual Balance Posting screen in the Admin Controller to Angular.
+
+
+Status on 27-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Created a simple application using Google authentication services.
+- Worked on UI changes for the Library Management System and added a menu to the navigation bar.
+
+
+Status on 29-12-2025 :: Mitrahsoft
+Wizzpay - Java/JSP
+- Created a new Spring MVC application and configured Redis Session for the application.
+- Tested Redis functionality using Redis Insight and resolved issues in the Redis key configuration.
+- Prepared the documentation for the Wizzpay project and API collections.
+- Reviewed SQL functions, triggers, and stored procedures, and refreshed Spring Boot and Java concepts.
+
+
+Status on 30-12-2025 :: Mitrahsoft
+- Watch the KT session on Al Sharif Shipping Modules (Dec 15).
+- Tried to understand the KT session screens: Vessel Type Master, Agent Master, and Line Master.
+- Analyzed SQL concepts — stored procedures, functions, and triggers—for the Al Sharif project.
+
+
+Status on 31-12-2025 :: Mitrahsoft
+- Set up the HEXALYTICS project on my local system and installed the required software with the help of the system admin.
+- Received KT from Vaikundamuthu (Account Holder) for the HEXALYTICS project and analyzed the DEV project UI.
+- Worked on SQL concepts—stored procedures, functions, triggers, sequences, and views—for the Al Sharif project.
+
+Status on 01-01-2026 :: Mitrahsoft
+- Holiday for New Year Day
+
+Status on 02-01-2026 :: Mitrahsoft
+- Configured the database connection and VPN access for the HEXALYTICS project.
+- Received KT from Vaikundamuthu (Account Holder) for the HEXALYTICS project and analyzed the DEV project UI.
+- Analyzed the PROC_PORT_EDI_LOAD_BATCH documentation and reviewed the related procedures, functions, and tables.
+- Created flow documentation for the PROC_PORT_EDI_LOAD_BATCH implementation.
+
+
+Status on 05-01-2026 :: Mitrahsoft
+- Received KT from Vaikundamuthu (Account Holder) for the HEXALYTICS project
+- Analyzed the PROC_PORT_EDI_LOAD_BATCH documentation and reviewed the related procedures, functions, and tables.
+- Developed a Spring Boot application to fetch EDI files from the Outlook inbox.
+- Implemented the functionality by migrating Oracle procedures and functions to Spring Boot with PostgreSQL.
+
+
+Status on 06-01-2026 :: Mitrahsoft
+- Created a new app registration in the Azure portal for fetching Port PDI files from the test Outlook mailbox.
+- Discussed Spring Boot–Outlook integration API permissions with Shyju (IT Support).
+- Reviewed the Operations module SRS documentation and updated the details to be provided by the client.
+- Attended the Spring Boot microservices session and analyzed the related documentation.
+
+
+Status on 07-01-2026 :: Mitrahsoft
+- Analyzed the Port Call Operation SRS document and created an implementation flow document for the Port Call Operation.
+- Verified the table columns, Figma designs, and LOV fields for the required Port Call Operation implementation objects.
+
+
+Status on 08-01-2026 :: Mitrahsoft
+- Analyzed the implementation of Port EDI integration for fetching EDI files from the email inbox and moving them to the server folder.
+- Reviewed the Port Call Operation SRS and updated missing remark fields in the implementation flow document.
+- Received the legacy code from Vaikundamuthu (Account Holder) and analyzed the code.
+- Checked the completed Operations and Transactions screen reports/printouts, as well as the global parameters and settings fields.
+
+
+Status on 12-01-2026 :: Mitrahsoft
+- Analyzed the Sales Quotation - project SRS document and created the document for the Sales Quotation - operation modules.
+- Reviewed the Spring Boot application with Spring Security task.
+- Analyzed the code flow for the Port EDI integration and reviewed the project folder structure.
+
+
+Status on 13-01-2026 :: Mitrahsoft
+- Watched the KT session video - Al sharif Application Operations Module Meeting Recording.
+- Revised the Core Java and Spring Boot concepts.
+- Prepared the documentation for Oracle PL/SQL procedure functionality for migration.
+- Analyzed the Port Call Operation SRS document and checked the table and procedure exists in the Database.
+
+
+Status on 14-01-2026 :: Mitrahsoft
+- Analyzed the Port Call Operation and Port EDI Integration SRS Documents.
+- Created the document for Port EDI Integration - Procedure Analysis document and Mail and Error notification logic documents.
+- Revised the Core Java and Spring Boot concepts.
+
+
+Status on 15-01-2026 :: Mitrahsoft
+- Holiday for Pongal
+
+
+Status on 16-01-2026 :: Mitrahsoft
+- Holiday for Pongal
+
+
+Status on 19-01-2026 :: Mitrahsoft
+- Analyzed the code flow for the Port EDI integration and identified the missing implementations.
+- Revised the Core Java and Spring Boot concepts.
+- Watched the KT session videos - Acorel(TATA Steal) project.
+
+
+Status on 20-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Discussed with Marco and Ruchita regarding the functionalities that required clarification in the frontend application.
+- Started implementing the clarified functionalities in the local environment.
+
+
+Status on 21-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Created an Angular application for the Order Search mashup in the local environment using static data.
+- Created components for the other two mashups: Order Attributes and Invoice Attributes.
+
+
+Status on 22-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with several people from Tata Steel regarding ESB and cDNA integration API details.
+- Clarified a few doubts related to frontend functionalities.
+
+
+Status on 23-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with Debashree and Heine and showcased the static UI that was created.
+- Clarified the cDNA APIs and related functionalities.
+- Started implementing ESB API integration in the backend application.
+
+
+Status on 26-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with Ruchita regarding the pending external dependencies for integrating the backend application with C4C and cDNA.
+
+
+Status on 27-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on implementing data publishing to the ESB from the backend application; completion is pending due to the unavailability of actual cDNA APIs.
+- Worked on implementing backend APIs to fetch material and ticket details by ID; completion is pending due to the unavailability of actual cDNA APIs.
+
+
+Status on 28-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Tested the cDNA APIs provided by Sagar, but access was restricted to invoke them. Debashree informed that Sagar is working on providing the required access.
+- Pushed the C4C and ESB APIs to Bitbucket.
+- Worked on restructuring the backend application and planned to create a repository and deploy the backend in Azure.
+
+
+Status on 29-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Got temporary access to the cDNA APIs and tested/analyzed them using Postman.
+- Worked on implementing the cDNA API calls in the backend application.
+- Worked on refactoring the backend code based on Ruchita's inputs.
+
+
+Status on 30-01-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on implementing data publishing to the ESB from the backend application; completion is pending due to the unavailability of actual cDNA APIs.
+- Worked on implementing backend APIs to fetch material and ticket details by ID; completion is pending due to the unavailability of actual cDNA APIs.
+
+
+Status on 02-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Created and exposed a new API in the backend application to save items to the ticket in C4C.
+- Implemented Data Lake API integration with the frontend application in local.
+- Worked on mapping material fields in C4C.
+- Worked on implementing the historical complaint warning source.
+
+
+Status on 03-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with Sait and Ruchita for the code and structure review in both frontend and backend applications.
+- Worked on the suggested modifications and changes based on the review feedback.
+
+
+Status on 04-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with Marco and Heine regarding the mapping of fields required in ServiceRequestItem (C4C) from the respective Data Lake API material fields.
+- Worked on restructuring the frontend application with SAP material integration.
+
+
+Status on 05-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with Marco and Heine regarding the mapping of fields required in ServiceRequestItem (C4C) from the respective Data Lake API material fields.
+- Worked on restructuring the frontend application with SAP material integration.
+
+
+Status on 06-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on implementing the SAP Fundamental NGX Core Material UI in the frontend application.
+- Discussed ESB field mappings with Marco.
+- Connected with Ruchita regarding integration backlog updates.
+- Implemented Swagger documentation for the backend application APIs.
+
+
+Status on 09-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Created a repository for the backend application in the TSN Azure platform.
+- Pushed the initial commit and created a CI pipeline.
+- Shared the Swagger JSON for the ESB Notification Service API.
+- Currently working on implementing Entra ID-based security.
+
+
+Status on 10-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with Sait and Ruchita for the project and code review.
+- Noted the suggested changes and worked on implementing them.
+- Created the pipeline and release for the development environment of the backend application.
+- Successfully deployed the backend application to the development environment.
+
+
+Status on 11-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Re-deployed both the Java and Angular applications as public App Services in the Azure environment, since isolated App Services are not accessible without AVD.
+- Fixed the static Swagger URL issue in the backend application.
+- Deployed the latest release to Azure and shared it with Soham.
+
+
+Status on 12-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on fixing the routing issues in the Angular App Service on the Azure platform.
+- Worked on generating Java classes from the WSDL and XSD files to be used as request and response models for ESB SOAP requests.
+
+
+Status on 13-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on fixing the routing issues in the Angular App Service on the Azure platform.
+- Worked on generating Java classes from the WSDL and XSD files to be used as request and response models for ESB SOAP requests.
+
+
+Status on 16-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Completed and optimized the ESB mappings based on the document provided by Marco.
+- Worked on resolving the ESB API issue.
+- Joined a call with TSN members to discuss and resolve the issue.
+- Currently working on integrating the ESB API into the application.
+
+
+Status on 17-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Created the Mashup screens for Order Attributes, Invoice Attributes, and Despatch Attributes in the frontend application using static values.
+- Updated the Fundamental NGX Material fd-busy-indicator default behavior by overriding the global style.css file.
+- Resolved the deployment issues in both the backend and frontend App Services.
+- Participated in a meeting with Tata Steel team members for Mashup and ESB testing and showcased the frontend application integrated with C4C.
+
+
+Status on 18-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Participated in a call with Sait and Ruchita to discuss the security implementation and the ESB testing blocker caused by the App Service gateway.
+- Worked on implementing security by removing the App Service and deploying the application with the required configurations in the Azure environment.
+- Resolved the deployment issue and updated the pipeline configuration in Azure DevOps.
+
+
+Status on 19-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with Pranay and Pankaj regarding the 403 WAF issue; the issue is now resolved and the API endpoints are accessible.
+- Resolved the deployment issues in the backend and frontend App Services by updating the release pipeline.
+- Developed a new API endpoint to retrieve Order, Invoice, and Despatch attributes.
+- Updated the frontend application to render the dynamic values accordingly.
+
+
+Status on 20-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Connected with Pranay and Pankaj regarding the 403 WAF issue; the issue is now resolved and the API endpoints are accessible.
+- Resolved the deployment issues in the backend and frontend App Services by updating the release pipeline.
+- Developed a new API endpoint to retrieve Order, Invoice, and Despatch attributes.
+- Updated the frontend application to render the dynamic values accordingly.
+
+
+Status on 21-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Learned about authenticating users using SSO for App Services in Azure.
+- Worked on implementing security for both the frontend and backend applications.
+
+
+Status on 23-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on implementing security for the frontend application, updated the application client ID, and pushed the changes to the feature/security-implementation branch.
+- Resolved the deployment issues in the backend and frontend App Services by updating the release pipeline.
+- Updated the UI changes as per the client’s requirements and added additional functionality to the frontend application.
+
+
+Status on 24-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Implemented the dynamic historic complaint details for the Update Ticket flow in the Search Mashup.
+- Resolved the connection reset issue for all OData client calls made from the backend application.
+- Worked on implementing integrated security for the application.
+
+
+Status on 25-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Updated the search component to use the new APIs.
+- Added request and response interfaces for the Order, Invoice, and Despatch endpoints and integrated the details tables as per the client requirement.
+- Implemented the Historic Complaint Details popup.
+- Explored the Historic Complaint Warning component and its related API.
+- Implemented a details popup that opens on clicking a complaint row or Complaint ID by reusing the historic warning details response.
+- Updated the Attributes Mashup to fetch dynamic values for Order, Invoice, and Despatch attributes.
+
+
+Status on 26-02-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on fixing the ESB mapping for the SOAP Complaint Notification Service.
+- The test notification successfully passed through ESB and MQ; the Compass team is currently testing and verifying the request.
+- Resolved the issue related to fetching historic complaint details.
+
+
+Status on 02-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Resolved the deployment issue in the backend and frontend App Services by updating the release pipeline.
+- Added security implementation for both the frontend and backend applications without SSO login and pushed the changes to the feature/security-latest branch.
+- Participated in a call with Janina and Ruchita to discuss the project process and planning for the previous week.
+
+
+Status on 03-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Fixed the layout issue to ensure both tables stay side-by-side and fit within the screen without horizontal scrolling.
+- Constrained the table width and enabled value cells to wrap properly.
+- Resolved the Material ID search issue where only the selected record was displayed after clicking Back To Select instead of showing the full search result.
+- Participated in a meeting with Tata Steel team members for Mashup and ESB testing and showcased the frontend application integrated into C4C.
+- Completed the frontend changes, pushed the updates to the Main branch, and deployed the application to the DEV environment.
+
+
+Status on 04-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Refactored and split the Fetch Materials and Attribute Mashup APIs into multiple individual APIs.
+- Updated the deprecated HTTP client with the latest lightweight HTTP client for ESB SOAP request calls.
+- Modified the frontend API calls according to the API refactoring done in the backend application.
+- Implemented SSO security for Tata Steel users and a login popup for SAP C4C users.
+- Tested the security implementation in the SAP C4C environment.
+
+
+Status on 05-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Refactored and split the Fetch Materials and Attribute Mashup APIs into multiple individual APIs.
+- Updated the deprecated HTTP client with the latest Simple HTTP client for ESB SOAP request calls.
+- Modified the frontend API calls in accordance with the API refactoring done in the backend application.
+
+
+Status on 06-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Resolved the deployment issue in the backend and frontend App Services by updating the release pipeline.
+- Created a variable group in Azure DevOps and resolved the pipeline build issue for the backend application.
+- Updated the environment variables in the Azure App Service and configured the Key Vault variables.
+
+
+Status on 07-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on the security implementation for the frontend application and updated the environment variables for Microsoft tenant login.
+- Configured environment variables in Azure App Service to replace backend YAML file placeholders.
+
+
+Status on 09-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Implemented security changes in the frontend application and updated the environment variables for Microsoft tenant login.
+- Explored the process of creating variable groups and configuring Azure Key Vault in Azure DevOps.
+- Configured environment variables in Azure App Service to replace placeholders previously defined in the backend YAML configuration.
+
+
+Status on 10-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Created App Services for the Test, Acceptance, and Production environments for both frontend and backend applications, and configured them to connect to their respective environments.
+- Resolved the build issue by updating the pipeline and release configuration settings.
+- Participated in a meeting with Sait to discuss the security login issue related to the Tata Steel account.
+- Worked on the security implementation for the frontend application and attempted to resolve the authentication issue.
+
+
+Status on 11-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Set up automatic release triggers for each environment based on the respective branch changes.
+- Updated the backend pipeline configuration to trigger only for code updates in the develop, release-qa, release-pre-prod, and release-prod branches.
+- Merged PR 273298, which updated the mapping of the complaint status and modified the tracking expression.
+- Learned how to create CI/CD pipelines using YAML configuration.
+- Created a new CD pipeline for the QA environment and configured the environment variables through the pipeline.
+
+
+Status on 12-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Set up automatic release triggers in the frontend App Service for each environment based on their respective branch updates.
+- Updated the pipeline configuration for the frontend application to trigger only when code changes are made to the develop, release-qa, release-pre-prod, and release-prod branches.
+- Watched the SonarQube project instructional video and learned how to implement SonarQube in applications.
+- Configured the CI/CD pipelines for the frontend applications deployed in the TAP (Test, Acceptance, and Production) environments.
+
+
+Status on 13-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Updated the pipeline configuration for both frontend and backend applications to ensure it triggers only when code changes are made to the develop, release-qa, release-pre-prod, and release-prod branches.
+- Updated the CI/CD pipeline configurations for the frontend applications deployed in the TAP (Test, Acceptance, and Production) environments.
+- Tested the frontend and backend applications and worked on fixing the WAF issue related to security authentication.
+
+
+Status on 16-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Updated the live log stream permissions for the TAP (Test, Acceptance, and Production) environments using the Azure CLI and obtained access to monitor logs across all three environments.
+- Tested real-time backend application console logs through the Azure CLI in the Azure Cloud environment.
+- Cleaned up the YAML files by removing unwanted code from both the frontend and backend applications.
+
+
+Status on 17-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Participated in a meeting with Sai Sadwik to share details about the Swagger JSON for each environment.
+- Updated the CDN credentials for the production environment and restarted the production App Service.
+- Cleaned up unwanted code from both the frontend and backend applications.
+
+
+Status on 18-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Participated in the weekly meeting with the Acorel integration team to discuss technical and business go-live backlog activities.
+- Updated the production environment variables and Key Vault values with the credentials provided by the Data Lake team and C4C.
+- Prepared the necessary documentation and data for the project handover, including frontend, backend, and pipeline configurations.
+
+
+Status on 19-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Prepared documentation for frontend and backend implementation, log monitoring, and environment configuration.
+- Participated in a meeting with Sait and Ruchita for the Tata Steel project handover session.
+- Worked on implementing Application Insights configuration for the Spring Boot application.
+
+
+Status on 20-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Prepared documentation for frontend and backend implementation, log monitoring, and environment configuration.- Worked on implementing Application Insights configuration for the Spring Boot application.
+
+
+Status on 23-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Implemented Application Insights configuration for the Spring Boot application.
+- Created the functional documentation for the Tata Steel Service Cloud application for the handover meeting.
+- Participated in a meeting with the Acorel team to discuss backlogs and dependencies for the technical go-live scheduled on Thursday.
+
+
+Status on 24-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Worked on and completed the environment variable setup for the TAP environments.
+- Configured the CI/CD pipelines for the frontend App Services in the TAP environments.
+- Worked on generating Swagger for the TAP environments to onboard the ESB API to APIM.
+
+
+Status on 25-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Resolved vulnerabilities reported in the frontend npm audit by upgrading dependency versions.
+- Participated in a meeting with Sait and Ruchita for the Tata Steel project handover session.
+- Fixed the alignment issue in the Historic Complaint Warning popup by updating the height of the table container class.
+
+
+Status on 26-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Fixed the vulnerability issues in the backend dependencies and deployed the applications to the server.
+- Secured the local configuration by moving credentials from application-local.yml to the .env file and replacing them with placeholders.
+
+
+Status on 27-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Removed console logs displaying ticket information and user email from the Angular application.
+- Resolved frontend vulnerabilities after functionality updates and verified the npm audit report by upgrading dependency versions.
+- Checked the KQL logs to verify whether the backend application was deployed using the correct YAML file.
+
+
+Status on 30-03-2026 :: Mitrahsoft
+Acorel - Java/Angular
+- Participated in a meeting with Sait and Ruchita for the Tata Steel project handover session.
+- Updated the functional documentation for the Tata Steel Service Cloud application for the handover meeting.
+- Resolved vulnerabilities reported in the frontend npm audit by upgrading dependency versions.
+
+
+Status on 01-04-2026 :: Mitrahsoft
+- Revised Java fundamentals, basics, and important features.
+- Studied the JDK, JRE, and JVM architectures along with the continuous processes involved during the compilation and interpretation of Java code.
+
+
+Status on 02-04-2026 :: Mitrahsoft
+- Learned Angular concepts such as data binding and guards.
+- Revised Core Java and Spring Boot concepts.
+- Prepared for a mock interview focusing on project description and self-introduction.
+
+
+Status on 03-04-2026 :: Mitrahsoft
+- Prepared for a mock interview focusing on project description and self-introduction.
+- Revised Core Java and Spring Boot concepts.
+- Attended the mock interview on project description and self-introduction.
+
+
+Status on 04-04-2026 :: Mitrahsoft
+- Prepared for a mock interview focusing on project description and self-introduction.
+- Revised Core Java and Spring Boot concepts.
+
+
+Status on 06-04-2026 :: Mitrahsoft
+- Prepared for a mock interview focusing on project description and self-introduction.
+- Revised Core Java and Spring Boot concepts.
+- Attended the mock interview on project description and self-introduction.
+
+
+Status on 08-04-2026 :: Mitrahsoft
+- Prepared for a mock interview focusing on project description and self-introduction.
+- Attended Mock Interview – Screening Round 2 on self-introduction and project description.
+- Revised Core Java and Spring Boot concepts.
+
+
+Status on 09-04-2026 :: Mitrahsoft
+- Prepared for a mock interview focusing on project description and self-introduction.
+- Attended Mock Interview – Screening Round 2 covering self-introduction and project description.
+- Revised Core Java and Spring Boot concepts.
+
+
+Status on 10-04-2026 :: Mitrahsoft
+- Prepared for a mock interview focusing on project description and self-introduction for Screening Round 3.
+- Learned Advanced Java concepts related to Threads and Concurrency.
+- Learned Angular concepts such as data binding and guards.
+
+
+Status on 13-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Added a new backend endpoint for deleting shifts and integrated it into the frontend application.
+- Raised a merge request with all the above changes.
+- Resolved the issue with the Edit button in the Shifts grid records and updated the PUT Shift service functionality.
+
+
+Status on 14-04-2026 :: Mitrahsoft
+- Holiday for Tamil new year
+
+
+Status on 15-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Identified and worked on resolving the responsive/scroll UI issue in Shift Edit mode.
+- Analyzed the API response issue in the frontend application and planned to create a new interface for Shift.
+- Renamed the frontend application logo to HITVMS.
+- Tested the Edit functionality in the Shift page.
+- Created a PR for the DEV-6559 ticket changes and raised it to Jose for both frontend and backend updates.
+
+
+Status on 16-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Resolved the issue where navigating to the /login path after login required the user to log in again.
+- Fixed the issue where the login page did not display an invalid user message.
+- Updated the profile name and roles displayed in the top-right corner.
+- Completed the frontend user interface for the login page.
+- Removed unnecessary System.out and console.log statements from both frontend and backend applications.
+- Updated the folder structure for the backend authentication API endpoints with security enhancements.
+
+
+Status on 17-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Implemented Flyway for database migration within the application.
+- Integrated the initial structure for the authentication login API with the HR frontend application.
+- Developed the login UI closely matching the provided design.
+- Updated the Admin menu section to include the Manage Roles page.
+- Created a new Users card under the Admin menu.
+
+
+Status on 18-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Implemented an automatic logout mechanism triggered after 10 minutes of user inactivity.
+- Learned about the Vue.js folder structure, created a simple Vue application, and built a basic component using Vue.js.
+- Cleaned up the frontend and backend applications by removing unnecessary code.
+- Designed and implemented Manage User API endpoints and integrated them into the frontend application to support user creation, modification, and deactivation.
+
+
+Status on 20-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Updated the icons for the tool fields in the User component table.
+- Fixed the retrieval issue for the admin:Shifts and admin:Users icons on the Admin page and updated the icons for the Shifts and Users admin cards.
+- Fixed the issue with displaying user details when clicking the show user details icon.
+- Resolved the roles input field display issue in both Create and Update user functionalities.
+- Added validations for Create and Update user operations and disabled the password field while updating user details.
+- Fixed the issue where user roles were not displayed while visualizing user details.
+
+
+Status on 21-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Updated the icons for the tool fields in the User component table.
+- Fixed the retrieval issue for the admin:Shifts and admin:Users icons on the Admin page and updated the icons for the Shifts and Users admin cards.
+- Fixed the issue with displaying user details when clicking the show user details icon.
+- Resolved the roles input field display issue in both Create and Update user functionalities.
+- Added validations for Create and Update user operations and disabled the password field while updating user details.
+- Fixed the issue where user roles were not displayed while visualizing user details.
+
+
+Status on 22-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Worked on the Users module for creating and updating user details.
+- Created new endpoints for Roles management, including create, update, and deactivate functionalities.
+
+
+Status on 23-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Updated the security configuration by assigning role-based access for CREATE, READ, UPDATE, and DELETE operations.
+- Added AccessDeniedHandler and CustomAuthenticationEntryPoint to handle 401 and 403 errors with appropriate role-based error responses.
+- Implemented a Toastr error popup to display access denied messages.
+
+
+Status on 24-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Worked on the remaining backend APIs for Users and Roles modules.
+- Implemented the security configuration based on roles and privileges.
+- Refactored the existing APIs to align with the new security implementation.
+- Worked on privilege-based component rendering in the HITVMS frontend application.
+
+
+Status on 25-04-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Analyze the frontend and backend code in the Strabag project.
+
+
+Status on 27-04-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strabag and team stand-up meetings and provided task updates.
+- Configured the Apache server.
+- Worked on ticket STRA-6985 to remove the Zebra form from the menu.
+- Removed Zebra from the child files along with its imports.
+- Attended the Strabag organization meeting with Laura and clarified a few doubts.
+
+
+Status on 28-04-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Reviewed the Zebra form implementation and removed unnecessary code.
+- Started working on ticket 7106 and analyzed its current behavior.
+
+
+Status on 29-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Updated the database table to include the newly added user fields.
+- Updated the User Create and Update APIs.
+- Fixed the issue where a new user could be created without confirming the password.
+- Rearranged the UI for the User Create and Update functionality.
+
+
+Status on 30-04-2026 :: Mitrahsoft
+HitPromo - Java/Angular
+- Fixed the password input field issue where typing and deleting were not functioning properly.
+- Added Current Position, Supervisor, User Category, and Approver User fields to the User card in the frontend application.
+- Updated the Department and Site APIs for the Access Restrictions section.
+
+
+Status on 01-05-2026 :: Mitrahsoft
+- Holiday for May Day
+
+Status on 04-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Analyzed the STRA-6489 ticket and updated the popup message for the unselected value.
+- Attended the presentation meeting for the STRA-7106 ticket with the Strabag team.
+
+
+Status on 05-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Created a merge request (MR) for ticket STRAT-7106 and updated its status.
+- Started working on ticket 6489, analyzed the requirements, and implemented the necessary changes.
+- Updated toaster messages across all translation files and reflected the changes in the labels.
+
+
+Status on 06-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meeting and provided the required updates.
+- Resolved the merge conflicts for ticket STRAT-6985 and updated its status.
+- Created the merge request for ticket STRAT-6489 and verified the functionality accordingly.
+- Started working on ticket 6391, analyzed the requirements, and implemented the necessary changes.
+- Learned about Vue.js folder structure, created a simple Vue application, and built a basic component using Vue.js.
+
+
+Status on 07-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Resolved merge conflicts for ticket STRAT-6985 and updated its status.
+- Worked on ticket STRAT-6391 and added the required changes to the feature branch.
+- Learned about Stripe payment gateway integration and created a simple application using Vue.js and Spring Boot.
+
+
+Status on 08-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Worked on ticket 6391, analyzed the requirements, and implemented the necessary changes.
+- Connected with Bibin and Cedomir to discuss ticket STRAT-6839 and its web flow.
+- Reviewed the logic handled in the respective functions and analyzed the response flow.
+
+
+Status on 09-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Preparing for a mock interview on project description and self-introduction.
+- Analyze the frontend and backend code in the Strabag project.
+- Learned about Vue.js folder structure, created a simple Vue application, and built a basic component using Vue.js.
+
+
+Status on 11-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Created a merge request (MR) for ticket STRAT-6391 and updated its status.
+- Attended the Strathek and team stand-up meeting and provided the required updates.
+- Worked on ticket 7138, analyzed the requirements, and implemented the necessary changes.
+- Had a discussion session with Cedomir and Bibin regarding ticket STRAT-6839.
+
+
+Status on 12-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Started working on ticket STRAT-7111 and analyzed its parent ticket, STRAT-6720.
+- Had a call with Sumesh to discuss the flow of ticket STRAT-6720.
+- Tested the null issue in both the test and local environments by creating the required tenders, and worked on fixing it.
+
+
+Status on 13-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meeting and provided the required updates.
+- Participated in the backlog meeting and discussed ticket estimations with the Strathek team.- Attended the team stand-up meeting and provided the required updates.
+- Worked on ticket STRAT-7111 by analyzing the NullPointerException (NPE) issue encountered while opening the project and tested it in the test and local environments.
+
+
+Status on 14-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Tested the null issue in both the test and local environments by creating the required tenders and worked on fixing the issue.
+- Created a merge request (MR) for ticket STRAT-7111 and updated its status.
+- Had a discussion call with Cedomir regarding QA testing for ticket STRAT-7106.
+
+
+Status on 15-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Worked on ticket 7138, analyzed the requirements, and implemented the necessary changes.
+- Reviewed the parent ticket STRAT-6839 and analyzed the fields from which the data is being fetched.
+- Checked the flow using debug mode and analyzed the behavior accordingly.
+
+
+Status on 18-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meeting and provided the required updates.
+- Had a discussion call with Thomas and Cedomir regarding the flow of tickets STRAT-7138 and STRAT-6839.
+- Reproduced the NullPointerException issue in the createContract functionality.
+- Worked on ticket STRAT-7138 by analyzing the requirements, fixing the issue, and implementing the necessary changes.
+
+
+Status on 19-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Participated in the STRAThek retrospective meeting with the STRAThek team members.
+- Started working on ticket STRAT-7182 and analyzed the task flow description.
+- Had a call with Ryszard regarding the web flow of the current ticket and reproduced the issue.
+
+
+Status on 20-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meeting and provided the required updates.
+- Started working on ticket STRAT-7182 and created a sample project to reproduce the issue in the local environment.
+- Implemented fixes for the No value present exception and verified them in the local environment.
+- Encountered missing flow data in the Bauk activities and explored alternative flows for analysis.
+
+Status on 21-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Implemented the required functionality for recreating the candidate partner and tested it successfully.
+- Done the presentation for the STRAT-7182 ticket with Cedomir and Ryszard.
+- Created the merge request for ticket STRAT-7182 and updated its status on the board.
+
+
+Status on 22-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meeting and provided the required updates.
+- Had a discussion call with Sumesh and Bibin regarding the branch setup for tickets STRAT-7125 and STRAT-6547.
+- Had a call with Younes regarding access to Qlik Cloud.
+- Resolved the merge conflicts in the feature branch while retaining the necessary changes.
+- Created a project for testing the STRAT-7182 ticket related to updating the status from 20 to 30 in BBM.
+
+
+Status on 23-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Learned about Vue.js, created a simple Vue application, built a basic component, and updated the style and script sections.
+- Analyzed the frontend and backend code in the Strabag project.
+- Learned Java and Spring Boot concepts from an interview perspective.
+
+
+Status on 25-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Checked the branch setup for ticket STRAT-7125.
+- Compared the develop branch with the parent branch feature/STRAT-6547.
+- Had a discussion call with Vishnu regarding Git branch creation for STRAT-7125.
+
+
+Status on 26-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Resolved merge conflicts in the feature/STRAT-6547 branch and pushed the changes to the feature/STRAT-7125 branch.
+- Had a discussion with Thomas regarding Git branch creation for ticket STRAT-7125.
+- Merged feature/STRAT-7184 into feature/STRAT-7125, resolved the merge conflicts, and pushed the changes.
+- Updated the QlikView URL links based on the selected language as per the requirement.
+- Need to connect with Younes to get permission to access the statistical QlikView.
+
+
+Status on 27-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Worked on ticket STRAT-7125 and updated the necessary changes.
+- Tested the QlikView URL links based on the selected language as per the requirement.
+- Checked the implementation regarding the update of the link in the Statistics (QlikView).
+
+
+Status on 28-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Analyzed the frontend and backend codebase, along with the pipeline configuration, in the Strabag project.
+- Revised Angular and Vue.js concepts.
+- Reviewed Java and Spring Boot concepts from an interview perspective.
+
+
+Status on 29-05-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Analyzed the frontend and backend codebase in the Strabag project.
+- Learned about JVM architecture with real-time code examples.
+- Revised Java and Spring Boot concepts from an interview perspective.
+
+
+Status on 01-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Resolved merge conflicts in the feature/STRAT-7125 branch while raising and merging the merge request.
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Participated in the Historie module introduction session with the Strathek team.
+- Started working on ticket STRAT-7160 and had a call with Lena to discuss the issue. Reproduced the issue while linking the service provider with the client.
+
+
+Status on 02-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Worked on ticket STRAT-7160 and tested the permission-related issue in the test environment.
+- Revised JVM architecture with real-time code examples.
+- Learned about Java design patterns, including Singleton, Factory, Builder, and Strategy.
+- Learned about distributed transaction concepts, including the Saga pattern.
+
+
+Status on 03-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Had a discussion with Munees and Shehin regarding Git branch creation for ticket STRAT-7160.
+- Resolved merge conflicts and started working on ticket STRAT-7160.
+- Had a discussion with Thomas regarding the workflow and requirements for ticket STRAT-7160.
+
+
+Status on 04-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Had a discussion with Shehin regarding the Internal Service Provider module for ticket STRAT-7160.
+- Started working on ticket STRAT-7145, analyzed the requirements, and tested the issue flow.
+- Checked the mail templates for the Internal Service Provider and adjusted the corresponding values.
+
+
+Status on 05-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Worked on the aligning the mail templates in the ISP module based on the given requirement.
+- Checked the mail template by triggering it , inserted the needed link and headings.
+- Worked on debugging the flow of organizing right for the user and altered it accordingly.
+
+
+Status on 06-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Revised Java design patterns, including Singleton, Factory, Builder, and Strategy, and implemented simple programs to reinforce understanding.
+- Revised Spring Framework concepts, including the IoC Container, Dependency Injection, and other core features.
+
+
+Status on 08-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Created a merge request (MR) for ticket STRAT-7145 and updated its status on the board.
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Had a call with Lena regarding ticket STRAT-7160 to reproduce the issue using different user access levels.
+- Worked on debugging the organizational rights flow for the specified user and analyzed the issue.
+
+
+Status on 09-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Committed the changes for ticket STRAT-7145 to the feature/ISP-SHARED branch and closed the other merge request.
+- Had a discussion with Shehin regarding the manager hierarchy and its comparison with the organizational hierarchy.
+- Worked on retrieving the organizational hierarchy (orgHierarchy) data in the corresponding function and verified it with different users and their respective organizational units.
+
+
+Status on 10-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Updated and reorganized the label language files for ticket STRAT-7145.
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Worked on updating the code for ticket STRAT-7160 and committed the changes to the feature/ISP-SHARED branch.
+- Started working on ticket STRAT-7263, analyzed the existing flow, implemented the required changes, pushed the updates, and created the merge request (MR).
+
+
+Status on 11-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Participated in the backlog meeting and discussed ticket estimations with the Strathek team.
+- Started working on ticket STRAT-7153, analyzed the existing flow, and reproduced the issue in both the test and local environments.
+- Updated the QlikView link in the standard menu, created a separate merge request (MR) for the change, and informed Aidana and Laura.
+- Had a call with Cedomir regarding testing for ticket STRAT-7145 and started working on the feedback provided.
+
+
+Status on 12-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Participated in the sprint planning meeting and discussed backlog tickets with the Strathek team.
+- Worked on implementing the changes for ticket STRAT-7145 and tested the mail synchronization against the provided template.
+- Committed and pushed the changes for ticket STRAT-7145 to the feature/ISP-SHARED branch and continued working on the in-progress ticket.
+
+Status on 15-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Reviewed the requirements and completed the implementation for ticket STRAT-7153.
+- Committed and pushed the changes for ticket STRAT-7153 and updated its status accordingly.
+- Started working on ticket STRAT-7086, focusing on the Settings menu in Vue 3.
+
+Status on 16-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Had a call with Cedomir regarding testing for ticket STRAT-7145 and committed the feedback-related changes to the feature/ISP-SHARED branch.
+- Discussed the Vue 3 dialog implementation with Mario.
+- Continued working on ticket STRAT-7086, focusing on implementing the Settings Dialog in Vue 3.
+
+Status on 17-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Had a call with Cedomir regarding testing for ticket STRAT-7145 and discussed the route link associated with the project data.
+- Continued working on ticket STRAT-7086, focusing on implementing the Settings Dialog in Vue 3.
+- Had a call with Emanuel and Sumesh regarding the ISP selection creation process.
+
+
+Status on 18-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Had a call with Jasmin regarding ticket STRAT-7086, discussing the implementation and flow of the new Vue 3 dialog.
+- Worked on updating the internal applicant details in the SK mail template for the Internal Service Provider.
+- Had a call with Shehin regarding the ISP selection mail configuration and completed the necessary configuration changes.
+
+
+Status on 19-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Reviewed ticket STRAT-7086 and analyzed its implementation flow in both Vue 2 and Vue 3, including the related bindings.
+- Had a call with Sumesh regarding the branch setup for the Mega Menu re-engineering project and documented the workflow.
+- Started setting up the branch for ticket STRAT-7270 and worked on resolving the merge conflicts.
+
+
+Status on 22-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Had a call with Thomas regarding the implementation for ticket STRAT-7086 and the synchronization between Vue 2 and Vue 3.
+- Implemented the required changes for the Settings Dialog in the Vue 3 pages and verified its functionality across all pages, ensuring proper synchronization with Vue 2.
+- Committed and pushed the changes for ticket STRAT-7086, updated its status, and started working on the next ticket.
+- Started setting up the branch for ticket STRAT-7270 and worked on resolving the merge conflicts.
+- Attended the soft skill training session with batch members.
+
+
+Status on 23-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Started working on ticket STRAT-7270 and reviewed the updated statistics link in QlikView.
+- Committed and pushed the changes for the ticket STRAT-7270, updated its status, and began working on the next task.
+- Resolved the merge conflicts with the develop branch and updated the ticket STRAT-7086 and pushed the changes.
+- Had a call with Lena regarding updates to the email notifications based on user approval levels.
+- Attended the soft skill training session with batch members.
+
+
+Status on 24-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Worked on ticket STRAT-7153 by removing the VS section from the email body and committed the feedback-related changes to the feature/ISP-SHARED branch.
+- Started working on ticket STRAT-7270 and analyzed the ticket flow and requirements.
+- Had a call with Munees Majid regarding ticket STRAT-7209 to reproduce the issue.
+- Participated in the technical introduction meeting with Thomas and Emanuel.
+
+
+Status on 25-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Participated in the backlog meeting and discussed ticket estimations with the Strathek team.
+- Started working on ticket STRAT-7209 and reproduced the NullPointerException and JSON Mapping Exception issues.
+- Created a project with multiple business fields to reproduce the issue and continued investigating it.
+
+
+Status on 26-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- I was on leave due to personal work.
+
+
+Status on 29-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Committed and pushed the changes for the ticket STRAT-7209, updated its status, and began working on the next task.
+- Started working on thicket STRAT-7219 and analyze the ticket flow and requirements.
+- Had a call with Ryszard regarding the web flow of the current ticket and reproduced the issue.
+
+
+Status on 30-06-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Continued working on ticket STRAT-7219, reproduced the issue, and investigated the root cause.
+- Cherry-picked the commit related to link updates in PCMSRV and Elasticsearch for the BBM mail sender.
+- Implemented the required functionality, created a new project for Contract Award, and validated all the acceptance criteria.
+
+
+Status on 01-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Had a discussion with Cedomir regarding reproducing the issue for ticket STRAT-7209.
+- Validated the acceptance criteria for ticket STRAT-7219 and removed the previously cherry-picked commit from the respective branch.
+- Committed and pushed the changes for ticket STRAT-7219, updated its status, and began working on the next task.
+- Learned about java concurrency and Multithreading concepts.
+- Attended the soft skill training session with batch members.
+- Started working on ticket STRAT-7206 by analyzing the requirements and understanding the ticket workflow.
+- Had a class with Daniel Kapferer regarding the order verification process for ticket STRAT-7206.
+
+
+Status on 02-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Continued working on ticket STRAT-7206, reproduced the issue, and investigated its root cause.
+- Updated the URL configuration to run the application in the local environment and debugged the function where the issue occurs.
+- Analyzed and tested the currency conversion logic using the configured exchange rate.
+- Learned about Java concurrency, including the ExecutorService framework, and multithreading concepts.
+
+
+Status on 03-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Reviewed the currency conversion in the Order Verification PDF and fixed the conversion issue.
+- Committed and pushed the changes for ticket STRAT-7206, updated its status, and started working on the next task.
+- Started analyzing the flow of ticket STRAT-7305 and attempted to reproduce the issue.
+- Learned about Java exception handling concepts, including checked and unchecked exceptions.
+
+
+Status on 06-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Analyzed the flow of ticket STRAT-7305 and attempted to reproduce the issue.
+- Implemented minor fixes and verified the synchronization between the BBM and standard projects.
+- Implemented new functions and verified the workflow for selecting construction methods and materials.
+
+
+Status on 07-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Had a call with Ryszard regarding the workflow of ticket STRAT-7305 and reproduced the issue.
+- Worked on resolving the synchronization issues between the existing BBMs and the standard project.
+- Implemented functions to synchronize BBMs with the standard project and verified the workflow.
+- Learned about Java concurrency, including the ExecutorService framework, Callable and Runnable interfaces, and multithreading concepts.
+
+
+Status on 08-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Deleted the local branch that contained the cherry-picked BBM changes and created a new feature branch.
+- Reviewed the synchronization of construction methods and materials between the standard project and BBM in both directions.
+- Implemented new synchronization functions and tested the data flow between the standard project and BBM.
+- Learned about Java concurrency, including the ExecutorService framework, Callable and Runnable interfaces, and multithreading concepts.
+
+
+Status on 09-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Participated in the backlog meeting and discussed ticket estimations with the Strathek team.
+- Committed and pushed the changes for ticket STRAT-7305, updated its status, and proceeded to the next task.
+- Started analyzing the workflow for ticket STRAT-7349 and attempted to reproduce the reported issue.
+- Learned about Java concurrency, including the ExecutorService framework, Callable and Runnable interfaces, and multithreading concepts.
+
+
+Status on 10-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Had a call with Shehin regarding the language file issue encountered during the installation of the develop branch.
+- Participated in the sprint planning meeting and discussed backlog tickets with the Strathek team.
+- Had a call with Aidana and Cedomir regarding ticket STRAT-7349, reproduced the issue, and updated its status.
+- Started analyzing the workflow for ticket STRAT-7228 and attempted to reproduce the reported issue.
+- Learned about Java concurrency concepts, including semaphores and locks.
+
+
+Status on 13-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Started analyzing the workflow for ticket STRAT-7228 and implemented the required changes based on the specified requirements.
+- Refactored the Vue.js language files and Java code by removing unnecessary labels.
+- Learned Java multithreading and concurrency concepts, including start(), run(), wait(), notify(), notifyAll(), the thread lifecycle, and thread pools.
+- Learned about load balancers and developed a sample application to demonstrate load balancing by running multiple application instances on different ports.
+- Learned GraphQL APIs and developed a sample Spring Boot application using GraphQL, testing it with Postman and the GraphiQL UI.
+
+
+Status on 14-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Participated in the STRAThek retrospective meeting with the STRAThek team members and shared the necessary updates.
+- Continued analyzing the workflow for ticket STRAT-7228 and implemented the required changes based on the specified requirements.
+- Refactored the Vue.js language files and Java code by adding the required labels.
+- Learned Java multithreading and concurrency concepts, including the thread lifecycle, and thread pools.
+
+
+Status on 15-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Added support for a new image format and tested the upload functionality with different image file formats.
+- Presented ticket STRAT-7228 to Cedomir and Ivan, and implemented the feedback received.
+- Started analyzing the workflow for ticket STRAT-7264 and attempted to reproduce the reported issue.
+- Learned about Java concurrency concepts, including semaphores and locks.
+
+
+Status on 16-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Contacted Rudolf Gatternig regarding ticket STRAT-7264 to create a new entry for 150411 - Umspannwerk / Konverterstation, and updated Thomas on the progress.
+- Tested the Performance Overview and Reference tabs to verify the workflow, identified the required record insertions for the STRAThek tables (PMP640 and PMP650), and updated Ivan on the status.
+- Discussed ticket STRAT-7228 with Ivan and Cedomir regarding the issue where preview images are not displayed in the Reference module.
+
+
+Status on 17-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Worked on ticket STRAT-7228 by selecting the new value in the Activity field and verifying its functionality.
+- Started working on ticket STRAT-7369 and attempted to reproduce the issue in the test, staging, and local environments.
+- Had a call with Shehin and configured the ConstructionProject, MailUtil, and ProjectFormular files to prevent email notifications from being triggered.
+- Had a call with Cedomir regarding ticket STRAT-7369, attempted to reproduce the issue, and continued working on it.
+- Learned about NoSQL databases, created an instance in Neo4j AuraDB, and developed a Spring Boot application to connect and interact with the database.
+
+
+Status on 20-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Had a call with Cedomir regarding ticket STRAT-7369, attempted to reproduce the issue, and discussed the BUAK ticket (STRAT-7129).
+- Had a call with Shehin regarding reproducing the issue by configuring CPAS to point to the test environment, and tested the flow using a Postman cURL request.
+- Successfully reproduced the issue in the local environment, identified the NullPointerException, and continued working on the fix.
+
+
+Status on 21-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Had a call with Cedomir to discuss reproducing the issue and the BUAK ticket (STRAT-7129).
+- Started working on the feedback provided by Cedomir to display a toast message when attempting to change the BBM status to 30.
+- Worked on the selection process by implementing null checks for the required values and verified the changes in the local environment.
+
+
+Status on 22-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Tested ticket STRAT-7129 in the local environment, compared the changes with the feature/TST branch, and informed Vishnu to reinstall the ticket in the TEST environment.
+- Updated Cedomir on the status of ticket STRAT-7129 regarding the BUAK exceptional issue.
+- Completed ticket STRAT-7369, committed and pushed the changes, created the merge request (MR), and updated the ticket status.
+- Started analyzing the workflow for ticket STRAT-7343 and attempted to reproduce the reported issue.
+
+
+Status on 23-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Participated in the backlog meeting and discussed ticket estimations with the STRAThek team.
+- Had a call with Ivan to discuss the requirements for ticket STRAT-7264. The ticket involves adding dropdown fields for Construction Methods and Building Materials, and I updated the ticket status accordingly.
+- Had a call with Shehin regarding the Construction Methods and Building Materials dropdowns for the Field of Activity.
+- Continued working on ticket STRAT-7343, implemented the required changes, and tested them in the local environment.
+
+
+Status on 24-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Worked on ticket STRAT-7343 regarding the EUR-converted Contract Sum and Forecast Result values in the BBM module.
+- Attended the Sprint Planning meeting, updated the remaining logging days, and moved the relevant tickets to the current sprint.
+- Implemented the fix to ensure the Contract Sum and Forecast Result values are calculated consistently, and verified the changes in the local environment.
+
+
+Status on 27-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the Strathek and team stand-up meetings and provided the required updates.
+- Worked on ticket STRAT-7343 regarding the EUR-converted Contract Sum and Forecast Result values in the BBM module.
+- Implemented the fix to ensure the Contract Sum and Forecast Result values are calculated consistently, and verified the changes across multiple projects in the local environment.
+- Completed ticket STRAT-7343, committed and pushed the changes, created the merge request (MR), and updated the ticket status.
+- Started working on another ticket by analyzing the requirements and beginning the implementation.
+
+
+Status on 28-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Resolved the merge conflicts for ticket STRAT-6985 and updated its status.
+- Added dropdown fields for Construction Methods and Building Materials by inserting the required records into the PMP640 and PMP650 tables.
+- Tested the acceptance criteria for ticket STRAT-7264 in the local and DEV environments, verified the functionality successfully, and added the installation notes to the corresponding ticket.
+- Had a call with Ryszard regarding the web workflow for ticket STRAT-7191 and successfully reproduced the reported issue.
+
+
+Status on 29-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the STRAThek and team stand-up meetings and provided the required updates.
+- Worked on ticket STRAT-7270, analyzed and resolved the merge conflicts, pushed the changes, and updated the ticket status.
+- Started working on ticket STRAT-7191, had a discussion with Ryszard, and obtained the credentials for a test user with AS4U rights.
+- Reproduced the issue using the new test user credentials in the local environment, analyzed the workflow, and continued working on the implementation.
+
+
+Status on 30-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Analyzed the use Navigation file to understand how it handles users with different roles and AS4U rights.
+- Reviewed the workflow for both Default and Reference users, implemented the required fixes, and verified the changes in the local environment.
+- Had a discussion session with Cedomir regarding ticket STRAT-7228 and move to Test QA.
+- Learned about kotlin and created a simple application on Android studio.
+
+
+Status on 31-07-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Attended the team stand-up meeting and provided the required updates.
+- Learned Kotlin and created a simple Android application using Android Studio.
+- Set up Android Studio, created a new Empty Activity, and resolved the build issue by upgrading the Android SDK version.
+- Created a login screen using Jetpack Compose and implemented the user login validation logic.
+
+
+Status on 03-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Learned the basics of Kotlin, including its introduction, functions, and execution flow, and created a simple Kotlin project.
+- Participated in a demo for STRAT-7191 with Ryszard and Cedomir, demonstrated the ticket flow, and completed the ticket.
+- Started analyzing the workflow for ticket STRAT-7349 and attempted to reproduce the reported issue.
+
+
+Status on 04-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Learned Kotlin basics, including variable types, conditional statements, loops, functions, arrays, and OOP concepts such as classes.
+- Practiced Kotlin concepts by creating a simple application to understand Kotlin syntax and its usage in applications.
+- Continued working on STRAT-7349, reproduced the issue in the local environment, and analyzed the workflow.
+
+
+Status on 05-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Learned Kotlin keywords and created a simple application to implement sample code and understand their usage.
+- Learned Kotlin basics, including OOP concepts such as classes, Singleton, lazy initialization, Enum classes, inner classes, inheritance, and interfaces.
+- Created a new Empty Activity and resolved the build issue by upgrading the Android SDK version.
+
+
+Status on 06-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Revised Java concurrency concepts, including the ExecutorService framework, Callable and Runnable interfaces, and multithreading.
+- Learned Kotlin concepts, including List, Set, Map, Flatten, and Filtering.
+- Learned the basics of AI concepts, including LLMs, Tokenizers, Tokens, and Transformers.
+
+
+Status on 07-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Revised the basics of AI concepts, including LLMs, Tokenizers, Tokens, and Transformers.
+- Learned Kotlin language concepts and practiced them through coding exercises.
+- Set up a RAG implementation using PostgreSQL with the pgvector extension.
+- Implemented RAG using Spring AI with a free LLM model through OpenRouter.
+- Worked on STRAT-7379, implemented the necessary fixes, and tested them in the local environment.
+
+
+Status on 10-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Learned Kotlin concepts, including language features such as access modifiers, packages and imports, and exception handling, along with functional programming concepts such as lambda, higher-order functions, and scope functions.
+- Learned about concurrency and coroutines in Kotlin and practiced the concepts with hands-on code.
+- Created a new project in Android Studio and learned about the two approaches for building UI: XML-based layouts and Jetpack Compose.
+
+
+Status on 11-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Learned and revised Java and Kotlin interview questions.
+- Worked on the STRAT-7394 ticket and implemented the required changes.
+- I was taken permission for 2 hours
+
+
+Status on 12-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- I was on leave due to personal work.
+
+
+Status on 13-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Revised Java concepts, including Memory Management, OOPs, and Multithreading.
+- Worked on STRAT-7074, implemented the necessary fixes, and tested them in the local environment.
+- Updated the AS4U rights implementation in the local code and obtained the response by manually updating the endpoint implementation.
+
+
+Status on 14-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Learned and revised Java and Kotlin interview questions.
+- Revised Java concepts, including Memory Management, OOPs, and Multithreading.
+
+
+Status on 17-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Worked on the feedback ticket STRAT-7219, implemented the necessary fixes, and tested them in the local environment.
+- Tried to fix the actual parsing issue in the BUAK error response in BUAK History and display the error message in the notification.
+- Learned and revised Java and Kotlin concepts and interview questions.
+
+
+Status on 18-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Continued working on ticket STRAT-7219, reproduced the issue, and investigated the root cause.
+- Updated the AS4U rights implementation in the local code and obtained the response by manually updating the endpoint implementation.
+- Learned and revised Java and Kotlin concepts and interview questions.
+
+
+Status on 19-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Updated the resume for mock interview preparation.
+- Learned and revised Java concepts, including variables, data types, and OOP concepts.
+- Prepared for a mock interview by practicing project descriptions and self-introduction.
+
+
+Status on 20-08-2026 :: Mitrahsoft
+Strabag - Java/VueJs
+- Continued working on ticket STRAT-7219, reproduced the issue, and investigated the root cause.
+- Preparing for a mock interview on project description and self-introduction.
+
+
+Status on 21-08-2026 :: Mitrahsoft
+- Preparing for a mock interview on project description and self-introduction.
+- Attended the mock interview on project description and self-introduction.
+- Learned and revised Java concepts and interview questions.
+
+
+Status on 24-08-2026 :: Mitrahsoft
+- Preparing for a mock interview on project description and self-introduction.
+- Learned and revised Java concepts and interview questions.
+- Learned JavaScript and React concepts and interview questions.
+
+
+Status on 25-08-2026 :: Mitrahsoft
+- Preparing for a mock interview on project description and self-introduction.
+- Attended the mock interview on project description and self-introduction.
+- Learned and revised Java concepts and interview questions.
+- Learned Javascript and React concepts and interview questions.
+
+
+Status on 26-08-2026 :: Mitrahsoft
+- Preparing for a mock interview on project description and self-introduction.
+- Attended the mock interview on project description and self-introduction.
+- Learned and revised Java concepts and interview questions.
+- Learned JavaScript and React concepts and interview questions.
+
+
+Status on 27-08-2026 :: Mitrahsoft
+- Preparing for a tomorrow's mock interview on project description and self-introduction.
+- Learned and revised Java concepts and interview questions.
+- Learned JavaScript and React concepts and interview questions.
+
+
+Status on 28-08-2026 :: Mitrahsoft
+- Preparing for a mock interview on project description and self-introduction.
+- Learned and revised Java concepts and interview questions.
+- Learned JavaScript and React concepts and interview questions.
+- Attended the mock interview on project description and self-introduction.
+
+
+Status on 31-08-2026 :: Mitrahsoft
+- Resolved the SDK version outdated issue to my Android application.
+- Learned and revised Java concepts and interview questions.
+- Attended the Technical discussion meeting and discussed about that concepts.
+
+
+Status on 01-09-2026 :: Mitrahsoft
+- Preparing for a mock interview on project description and self-introduction.
+- Learned and revised Java concepts and interview questions.
+- Attended the technical discussion meeting and discussed the related concepts.
+
+
+Status on 02-09-2026 :: Mitrahsoft
+- Resolved the outdated SDK version issue in the Android application.
+- Learned and revised Java concepts and interview questions.
+- Attended the technical discussion meeting and discussed OOPs concepts.
+
+
+Status on 03-09-2026 :: Mitrahsoft
+- Learned and revised Java concepts and interview questions, including Static, Final, Constructors, String, StringBuffer, and StringBuilder.
+- Attended the technical discussion meeting and discussed concepts related to Static, Final, Constructors, String, StringBuffer, and StringBuilder.
+- Updated the SDK version to 36 and made the code production-ready.
+
+
+Status on 04-09-2026 :: Mitrahsoft
+- Created a Kotlin application using Google Maps services to trigger alarms based on a custom distance from the target location.
+- Learned and revised Java concepts and interview questions.
+- Attended the technical discussion meeting and discussed concepts related to Static and Final.
+
+
+Status on 07-09-2026 :: Mitrahsoft
+- Learned and revised Java concepts and interview questions.
+- Attended the technical discussion meeting and discussed concepts related to collection.
+
+
+Status on 08-09-2026 :: Mitrahsoft
+- Updated a Kotlin application using Google Maps services to trigger alarms based on a custom distance from the target location.
+- Learned and revised Java concepts and interview questions, including Java 8 features.
+- Attended the technical discussion meeting and discussed concepts related to Collections.
+
+
+Status on 09-09-2026 :: Mitrahsoft
+- Learned and revised Java concepts and interview questions, including Multithreading concepts.
+- Discussed the concepts from the previous Java session, including how serialization and deserialization work internally.
+
+
+Status on 10-09-2026 :: Mitrahsoft
+- Learned about Java Streams and practiced working with Collections using intermediate and terminal operations.
+- Learned and revised Java concepts and interview questions, including Multithreading concepts.
+
+
+Status on 11-09-2026 :: Mitrahsoft
+- Learned about Java Streams and practiced working with Collections using intermediate and terminal operations.
+- Learned and revised Java concepts and interview questions, including Multithreading concepts.
+- Attended the technical discussion meeting and discussed concepts related to Multithreading concepts.
+
+
+Status on 14-09-2026 :: Mitrahsoft
+- Holiday (Ganesa Sathurthi)
+
+
+Status on 15-09-2026 :: Mitrahsoft
+- Learned and revised Java concepts and interview questions, including Multithreading concepts.
+- Learned about Spring MVC and created a simple application using JSP.
+- Updated the SDK version to 36 and made the Android application production-ready.
+
+
+Status on 16-09-2026 :: Mitrahsoft
+- Learned and revised Java concepts and interview questions, including Multithreading concepts.
+
+
+Status on 17-09-2026 :: Mitrahsoft
+- I was on leave
+
+
+Status on 18-09-2026 :: Mitrahsoft
+- Learned and revised Java concepts and interview questions, including Multithreading concepts.
+
+
+Status on 21-09-2026 :: Mitrahsoft
+- Learned and revised Java concepts and interview questions, including Multithreading concepts.
+- Attended the technical discussion meeting and discussed the remaining concepts related to Multithreading.
+- Learned about Java 1.1 concepts with practical examples.
+
+
+Status on 22-09-2026 :: Mitrahsoft
+- Learned and revised Spring fundamentals concepts and interview questions.
+- Attended the technical discussion meeting and discussed the Spring core.
+
+
+Status on 23-09-2026 :: Mitrahsoft
+- Learned and revised Spring fundamentals concepts and interview questions.
+- Attended the technical discussion meeting and discussed the Spring annotations.
+- Optimized the AdMob configuration for safer testing and improved application stability.
+- Removed unnecessary sections from the Kotlin application, improved app performance, and fixed various bugs.
+
+
+Status on 24-09-2026 :: Mitrahsoft
+- Learned and revised Spring fundamentals concepts and interview questions.
+- Attended the technical discussion meeting and discussed the Spring annotations.
+
+
+Status on 25-09-2026 :: Mitrahsoft
+- Learned and revised Spring fundamentals concepts and interview questions.
+- Learned about Javascript and React concepts for interview.
+
+
+Status on 28-09-2026 :: Mitrahsoft
+- Learned and revised Spring fundamentals and related interview questions.
+- Learned and revised JavaScript and React concepts for interview preparation.
+- Prepared for the technical session on Spring JPA and persistence layer annotations.
+- Attended the technical discussion meeting and discussed Spring JPA and persistence layer annotations.
+
+
+Status on 29-09-2026 :: Mitrahsoft
+- Learned and revised Spring fundamentals and related interview questions.
+- Learned and revised JavaScript and React concepts for interview preparation.
+
+
+Status on 30-09-2026 :: Mitrahsoft
+- Prepared for the technical screening interview covering Spring Boot, Kotlin, Android Java, and React
+- Attended the client screening interview for Java and backend application development.
+
+
+Status on 01-10-2026 :: Mitrahsoft
+- Learned and revised Spring fundamentals and related interview questions.
+- Learned and revised JavaScript and React concepts for interview preparation.
+
+
+Status on 02-10-2026 :: Mitrahsoft
+- Holiday for Gandhi Jayanti
+
+
+Status on 05-10-2026 :: Mitrahsoft
+- Attended the technical discussion meeting and discussed recent interview scenario-based questions.
+- Prepared for the technical screening interview covering Spring Boot, Kotlin, Android Java, and React.
+- Attended the client screening interview for Native Android Development.
+
+
+Status on 06-10-2026 :: Mitrahsoft
+- Prepared for the technical screening interview covering Spring Boot, Kotlin, Android Java, and React.
+- Learned about Github action workflow with practical example.
+- Learned Kotlin and created a simple Android application using Android Studio.
+
+
+Status on 07-10-2026 :: Mitrahsoft
+- Prepared for the technical screening interview covering Spring Boot, Kotlin, Android Java, and React.
+- Attended the client screening interview for Native Android Development.
+- Learned about SOLID principles and Java design patterns.
+- Prepared for the technical session on Monolithic vs. Microservices architecture, Circuit Breaker, and Load Balancing.
+
+
+Status on 08-10-2026 :: Mitrahsoft
+- Prepared for the technical screening interview covering Spring Boot, Kotlin, Android Java, and React.
+- Learned about Shell scripting and applied it to edit configurations in IntelliJ IDEA.
+- Tested AWS services locally using LocalStack, created an S3 bucket using a script, and verified it through the LocalStack UI.
+- Prepared for the technical session on Monolithic vs. Microservices architecture, Circuit Breaker, and Load Balancing.
+
+
+Status on 09-10-2026 :: Mitrahsoft
+- Prepared for the technical screening interview covering Spring Boot, Kotlin, Android Java, and React.
+
+
+Status on 12-10-2026 :: Mitrahsoft
+- Prepared for the technical session on Monolithic vs. Microservices architecture, Circuit Breaker, and Load Balancing.
+- Tested AWS services locally using LocalStack, created an S3 bucket using a script, and verified it through the LocalStack UI.
+- Revised Java, Spring Boot, and React concepts in preparation for technical interviews.
+
+
+Status on 13-10-2026 :: Mitrahsoft
+- Prepared for the technical session on Monolithic vs. Microservices architecture, Circuit Breaker, and Load Balancing.
+- Tested AWS services locally using LocalStack, created an S3 bucket using a script, and verified it through the LocalStack UI.
+- Revised Java, Spring Boot, and React concepts in preparation for technical interviews.
+
+
+Status on 14-10-2026 :: Mitrahsoft
+- I have taken sick leave for toothache
+
+
+Status on 15-10-2026 :: Mitrahsoft
+- Prepared for the technical session on Monolithic vs. Microservices architecture, Circuit Breaker, and Load Balancing.
+- Tested AWS services locally using LocalStack, created an S3 bucket using a script, and verified it through the LocalStack UI.
+- Revised Java, Spring Boot, and React concepts in preparation for technical interviews.
+
+
+Status on 16-10-2026 :: Mitrahsoft
+- Revised Java, Spring Boot, and React concepts in preparation for technical interviews.
+- Created the frontend application and learned deployment using netlify for Angular and react application.
+- Learned about Github workflow and create simple workflow to update application code using cron.
+- Created a Kotlin application using Google Maps services to trigger alarms based on a custom distance from the target location.
+
+
+Status on 19-10-2026 :: Mitrahsoft
+- Holiday for Saraswathi pooja
+
+
+Status on 20-10-2026 :: Mitrahsoft
+- Developed a Kotlin-based e-commerce application with a Spring Boot backend.
+- Resolved communication issues between the Android application and the backend, and deployed the backend application.
+- Revised Java, Spring Boot, and React concepts in preparation for technical interviews.
+
+
+Status on 22-10-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Updated Karaoke Sorting filter visibility for the 24-hour and less-hours menu options.
+- Worked on adding move buttons to the compact view, arranged in two rows and two columns on the right side, consistent with the normal view.
+- Improved the compact view with label tooltips, vertical separators, and the More Options button, including the Duplicate Request option.
+- Updated the Sing Karaoke Request label's background color in both compact and normal views to match the Listen to Song Request label, with reduced color intensity, and removed the background color from the More Options icon.
+- Worked on adding the Archive option to the Shoutouts screen's More Options menu for both compact and normal views.
+
+
+Status on 23-10-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Separated the compact view components from the notification.js file to improve code organization and maintainability.
+- Updated the Sing Karaoke Request label's striped background to match the Listen to Song Request label, applying the change only to Karaoke Sorting and removing the background from the Sing Karaoke Request label.
+- Improved compact view responsiveness by addressing text and label overflow issues on smaller screen sizes.
+- Implemented horizontal scrolling for overlapping text and labels without wrapping content onto additional lines, while keeping the “By” label on the second line separate.
+- Worked on implementing the tip animation for song requests in both normal and compact views.
+
+
+Status on 26-10-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Removed the background color from the Karaoke and Listen to Song Request labels.
+- Implemented the tipLux-vinyl spinning vinyl animation for song requests in both normal and compact views, restricted to the song requests menu.
+- Adjusted the vinyl animation's position, brightness, and alignment to improve its appearance within the request box.
+- Improved the compact-view animation responsiveness by increasing the visibility of the $ symbol and adjusting the vinyl size and position across screen sizes.
+- Worked on documenting the DJDesk project code and creating an Antigravity skill to support project-specific development and maintenance.
+
+
+Status on 27-10-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Implemented the tipLux-vinyl spinning vinyl animation for song requests in both normal and compact views, restricted to the song requests menu.
+- Worked on documenting the DJDesk project code and creating an Antigravity skill to support project-specific development and maintenance.
+
+
+Status on 28-10-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Applied 1px borders to cards with “Coming Up Soon” and “In The Queue” labels, using the existing green and yellow count background colors, respectively.
+- Updated the compact view by removing horizontal scrolling, grouping all labels into a single container, and enabling text wrapping to prevent UI overflow.
+- Adjusted all labels, including song name and email, to display on a single line where possible and wrap responsively when needed.
+- Removed the Verified text from the compact view and excluded Verified Tip cards from the All and Song Requests menus.
+- Resolved React warnings in CommonCard related to the key prop and prevented customHover, customBorder, and customBg props from being passed to DOM elements.
+
+
+Status on 29-10-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Learned about Github workflow and create simple workflow to update application code using cron.
+- Resolved React warnings in CommonCard related to the key prop and prevented customHover, customBorder, and customBg props from being passed to DOM elements.
+- Worked on applying conditional card borders for Coming Up Soon, In The Queue, and Karaoke/Listen to Song Request labels in both normal and compact views.
+- Updated the left accent color in the normal Karaoke Sorting view based on the selected period label, using green for Coming Up Soon and yellow for In The Queue.
+- Implemented priority handling when both period labels are selected, giving Coming Up Soon priority for the left accent color.
+- Worked on maintaining the existing card UI when neither period label is selected and applying consistent striped backgrounds and 1px border colors based on the selected conditions.
+- Worked on aligning the compact view with the normal view behavior, removing Karaoke/Listen striped backgrounds and left accents outside the Karaoke Sorting filter, while retaining period-based styling and displaying both Tips and Sing/Listen labels.
+
+
+Status on 30-10-2026 :: Mitrahsoft
+- I was on leave
+
+
+Status on 02-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Updated the striped background styling for Sing/Listen labels in both normal and compact views, maintaining the existing In The Queue and Coming Up Soon border and left accent conditions in the All screen, consistent with the Karaoke Sorting filter.
+- Increased the left accent border thickness across the application in the normal view.
+- Refactored notification card styles to ensure consistent appearance across normal and compact views.
+- Implemented system tray functionality for the application, including a context menu for NoSongRequests.
+- Reviewed and resolved edge cases related to the removal of the hide-window functionality, ensuring proper application behavior when directly closing the window.
+
+
+Status on 03-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Learned how to develop desktop applications using Electron and React.
+- Created a simple desktop application using Electron and React.
+
+
+Status on 04-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Learned the basics of WebSockets and their role in real-time communication between client and server.
+
+
+Status on 05-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Learned about Microsoft Partner Center and the process of deploying desktop applications.
+- Created a testing build, prepared a flight for QA testing, and tested the application’s closing conditions.
+
+
+Status on 06-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Fixed the request tab count issue by including both song request and shoutout counts in the total count display.
+- Resolved the issue where shoutout counts were not included in the tab count.
+- Added the “Skipped” label to the compact view for skipped-line requests.
+- Implemented and maintained tooltips for the “Skipped” label in the compact view.
+- Removed the neon animation from Tips in the compact view and restricted the neon animation to “Skipped the Line” requests only.
+
+
+Status on 09-11-2026 :: Mitrahsoft
+- Holiday for Diwali
+
+
+Status on 10-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Tested the serato dj pro application crate songs request
+- Added the implementation for the future song request
+
+
+Status on 11-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Tested the LyricSync application and replicated its core functionality.
+- Implemented the complete LyricSync application.
+- Improved the stage layout, artwork backdrop, transport bar, and action buttons.
+- Created the documentation and added updated application and playback screenshots.
+
+
+Status on 12-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Developed the full-stack application for real-time lyrics synchronization.
+- Implemented live lyrics highlighting, smooth auto-scrolling, and audio playback tracking.
+- Integrated the Audd API to detect song details and the LrcLib API to fetch synchronized lyrics.
+- Integrated audio detection, LrcLib API, privacy features, and automated testing.
+
+
+Status on 13-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Added the Upgrade button for non-Pro users and moved it above the Settings button in the sidebar.
+- Updated the Contact Us URL and Need Help navigation, and refactored the URL constant to a generic webURL name.
+- Implemented the Raffle, Fan Voting, and My Fans Dashboard sidebar buttons with the required URLs and existing email validation logic.
+- Added external link icons to the sidebar buttons and improved the icon alignment for My Fans Dashboard.
+- Completed the Raffle, Fan Voting, and My Fans Dashboard sidebar changes while removing the additional buttons that were not part of the requested scope.
+
+
+Status on 16-11-2026 :: Mitrahsoft
+- I was on leave
+
+
+Status on 17-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Investigated the Electron desktop application's standalone Windows EXE installer update issue, where the existing application process remains running in the background after installation.
+- Reviewed the project configuration requirements, including Electron version, `package.json`, installer technology, and application lifecycle management.
+- Worked on implementing graceful application shutdown during standalone EXE installation, covering multiple BrowserWindow instances, system tray processes, custom close handlers, and background processes.
+- Worked on ensuring the installer waits for the existing application process to exit before proceeding, with a safe timeout and fallback termination mechanism to prevent conflicts.
+- Focused on preserving Microsoft Store MSIX update functionality, user data, and application settings while supporting automatic launch of the newly installed version without duplicate instances.
+- Prepared for the Java Developer interview and attended the AI-powered interview.
+
+
+Status on 18-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Reviewed project configuration requirements, including the Electron version, package.json, installer technology, and application lifecycle management.
+- Tested the implementation of graceful application shutdown during standalone EXE installation, covering multiple BrowserWindow instances, system tray processes, custom close handlers, and background processes.
+- Investigated and resolved the desktop iOS build issue and the Microsoft Partner Center flight version issue.
+
+
+Status on 19-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Need to update.
+
+
+Status on 20-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Need to update.
+
+
+Status on 23-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Tested the graceful application shutdown implementation locally during standalone EXE installation, covering system tray processes, custom close handlers, and background processes.
+- Reviewed the code related to the standalone EXE installation shutdown issue and created a backup of the current changes.
+- Revised Spring Boot annotations and core Java fundamentals.
+
+
+Status on 24-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- I took half day leave.
+
+
+Status on 25-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Pulled the latest changes into the local branch and resolved merge conflicts.
+- Ensured the installer waits for the existing application to close before installing the new version.
+- Tested different application closing scenarios and fixed potential lifecycle issues.
+- Reviewed the standalone EXE update process to ensure existing user data and settings are preserved.
+- Ensured the newly installed version launches automatically after the update.
+
+
+Status on 26-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Identified and fixed the main issues with the Windows and macOS standalone installers.
+- Improved application shutdown to safely close background processes, scans, windows, and system tray icons.
+- Created a custom Windows installer that detects running apps, closes them safely, and allows users to retry if needed.
+- Added macOS installer scripts to close the existing app, install the update, and reopen it.
+- Updated installer configurations and fixed build compatibility issues.
+- Verified the application build, configuration, and Windows installer successfully.
+
+
+Status on 27-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Prepared for the interview and attended the client interview for the iOS Developer position.
+
+
+Status on 30-11-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Added the Booking menu to the sidebar with Explore, View, Edit, and Hide options, including a calendar icon and New badge.
+- Implemented authenticated Booking navigation using dynamic tabs, base URL, and secure email parameters.
+- Enhanced the sidebar accordion with New badge support, two-line subtitles, and highlighted Booking styling.
+- Audited Raffle and Booking authentication URLs and verified secure email handling.
+- Added the Lyrics Sync option to both normal and compact song request menus with a reusable UI component and Synced indicator.
+- Integrated authenticated Lyrics Sync navigation using secure email and song ID.
+- Successfully verified the production React build with no new warnings.
+
+
+Status on 01-12-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Added booking accordion menu with explore, view, edit, and hide actions
+- Added booking menu click handler with authenticated URL handling
+- Enhanced sidebar accordion with new badge, two-line subtitle, and persistent highlight styling
+- Added lyrics sync option to shared song request menu
+- Implemented authenticated lyrics sync URL handling using secure email and song ID- Added shared lyrics option renderer with orange icon and green synced badge
+- Verified production React build compiles successfully without new warnings
+
+
+Status on 02-12-2026 :: Mitrahsoft
+- I have taken sick leave for fever.
+
+
+Status on 03-12-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Added the Booking menu and Lyrics Sync functionality, tested both features, and pushed the changes to the child branch.
+- Added a brand-orange flashing animation to the Allow and More Options buttons for unapproved Shoutout requests.
+- Verified the button visibility conditions and successfully completed the production build with no errors.
+
+Status on 07-12-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Added Booking menu and Lyrics Sync functionality, along with flashing orange highlights for unapproved Shoutout actions.
+- Implemented a SQLite-based crate database with WAL mode, indexed columns, atomic track replacement, folder deletion, library retrieval, and clean database shutdown.
+- Added automatic migration of existing per-folder JSON files into SQLite and updated main process IPC handlers to use the database for folder selection, rescanning, removal, uploads, and matching.
+- Prepared for the technical session on Apache Kafka and its components, and attended the session.
+
+
+Status on 08-12-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Needs to update the timesheet
+
+
+Status on 09-12-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Needs to update the timesheet
+
+
+Status on 10-12-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Needs to update the timesheet
+
+
+Status on 11-12-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Needs to update the timesheet
+
+
+Status on 14-12-2026 :: Mitrahsoft
+- I was on leave
+
+
+Status on 15-12-2026 :: Mitrahsoft
+DjDesk - ReactJs/ElectronJs
+- Identified and fixed the NSIS installer restart issue when the application was running in the system tray.
+- Updated the installer and Electron main process to use a separate restart flag and relaunch the application correctly after installation.
+- Added system tray cleanup to prevent duplicate instances and verified the code and build configuration.
+- Attended the client interview assessment for the Aavano project, which included behavioral and cognitive assessments.
